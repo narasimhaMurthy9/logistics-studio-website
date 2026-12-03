@@ -1,0 +1,138 @@
+import { useState } from 'react';
+import { Link, useParams } from 'react-router-dom';
+import { ArrowUpRight, CheckCircle2, Clock, Layers } from 'lucide-react';
+import { ALL_SERVICES } from '../data/siteData';
+import './SubPages.css';
+
+export function ServicesPage() {
+  const { slug } = useParams<{ slug?: string }>();
+  const [selectedCategory, setSelectedCategory] = useState<string>('All');
+
+  if (slug) {
+    const matched = ALL_SERVICES.find((s) => s.slug === slug) || ALL_SERVICES[0];
+
+    return (
+      <div>
+        <section className="page-hero-band">
+          <div className="container">
+            <div className="breadcrumb">
+              <Link to="/">Home</Link> / <Link to="/services">Services</Link> / <span>{matched.title}</span>
+            </div>
+            <span className="tag-pill" style={{ marginBottom: 16 }}>{matched.category}</span>
+            <h1 className="h1" style={{ color: '#fff', maxWidth: 820, marginBottom: 18 }}>
+              {matched.title}
+            </h1>
+            <p className="body-large" style={{ color: 'rgba(255,255,255,0.78)', maxWidth: 680, margin: 0 }}>
+              {matched.description}
+            </p>
+          </div>
+        </section>
+
+        <section className="section-wrapper">
+          <div className="container detail-grid">
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 32 }}>
+              <div>
+                <h2 className="h4" style={{ marginBottom: 10 }}>Who it’s for</h2>
+                <p className="text-muted" style={{ margin: 0 }}>{matched.whoItsFor}</p>
+              </div>
+
+              <div>
+                <h2 className="h4" style={{ marginBottom: 14 }}>How we deliver it</h2>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+                  {matched.howWeDeliver.map((d) => (
+                    <div key={d} className="surface-card" style={{ flexDirection: 'row', alignItems: 'center', padding: 18 }}>
+                      <CheckCircle2 size={20} color="var(--color-brand)" style={{ flexShrink: 0 }} />
+                      <span style={{ fontWeight: 500, fontSize: 16 }}>{d}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <h2 className="h4" style={{ marginBottom: 10 }}>Why it matters</h2>
+                <p className="text-muted" style={{ margin: 0 }}>{matched.whyItMatters}</p>
+              </div>
+            </div>
+
+            <aside className="sidebar-box">
+              <h3 className="h5" style={{ marginBottom: 20 }}>Engagement Snapshot</h3>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 18, marginBottom: 28 }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+                  <Clock size={20} color="var(--color-brand)" />
+                  <div>
+                    <div className="body-small text-muted">Typical timeline</div>
+                    <div style={{ fontWeight: 600 }}>{matched.timeline}</div>
+                  </div>
+                </div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+                  <Layers size={20} color="var(--color-secondary)" />
+                  <div>
+                    <div className="body-small text-muted">Engagement model</div>
+                    <div style={{ fontWeight: 600 }}>{matched.startingPrice}</div>
+                  </div>
+                </div>
+              </div>
+              <Link to="/contact" className="btn-brand" style={{ width: '100%' }}>
+                Discuss This Service <ArrowUpRight size={18} />
+              </Link>
+            </aside>
+          </div>
+        </section>
+      </div>
+    );
+  }
+
+  const categories = ['All', 'EDI Services', 'Strategy & Development', 'Dedicated Teams', 'AI & Data Science', 'Modernization', 'Sustainability'];
+  const filtered = selectedCategory === 'All' ? ALL_SERVICES : ALL_SERVICES.filter((s) => s.category === selectedCategory);
+
+  return (
+    <div>
+      <section className="page-hero">
+        <div className="container">
+          <div className="breadcrumb">
+            <Link to="/">Home</Link> / <span>Services</span>
+          </div>
+          <h1 className="h1" style={{ maxWidth: 820, marginBottom: 16 }}>
+            Logistics Studio Services & EDI Capabilities
+          </h1>
+          <p className="body-large text-muted" style={{ maxWidth: 680, margin: 0 }}>
+            Six service lines built exclusively for 3PLs, freight forwarders, warehouse operators, and last-mile carriers.
+          </p>
+        </div>
+      </section>
+
+      <section className="section-wrapper">
+        <div className="container">
+          <div className="filter-bar">
+            {categories.map((cat) => (
+              <button
+                key={cat}
+                type="button"
+                className={`filter-pill ${selectedCategory === cat ? 'is-active' : ''}`}
+                onClick={() => setSelectedCategory(cat)}
+              >
+                {cat}
+              </button>
+            ))}
+          </div>
+
+          <div className="cards-grid-3">
+            {filtered.map((s) => (
+              <Link key={s.slug} to={`/services/${s.slug}`} className="surface-card">
+                <span className="tag-pill" style={{ alignSelf: 'flex-start' }}>{s.category}</span>
+                <h2 className="h5">{s.title}</h2>
+                <p className="text-muted body-small" style={{ margin: 0, flex: 1 }}>{s.description}</p>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingTop: 12, borderTop: '1px solid rgba(3,3,15,0.08)' }}>
+                  <span className="body-small" style={{ fontWeight: 600 }}>{s.startingPrice}</span>
+                  <span className="underlined-link" style={{ fontSize: 14 }}>
+                    Details <ArrowUpRight size={15} />
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}

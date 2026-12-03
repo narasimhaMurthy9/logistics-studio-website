@@ -1,0 +1,59 @@
+.contact-cta-band {
+  background-color: var(--color-band);
+  color: var(--color-on-band);
+  padding: 64px 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.contact-marquee-wrap {
+  width: 100%;
+  overflow: hidden;
+  margin-bottom: 48px;
+}
+
+.contact-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: contact-move 22s linear infinite;
+}
+
+.contact-marquee-item {
+  font-size: clamp(44px, 7vw, 96px);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1;
+  white-space: nowrap;
+  padding-right: 48px;
+  color: #ffffff;
+}
+
+.contact-marquee-item span {
+  color: var(--color-brand);
+}
+
+.contact-cta-box {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  justify-content: space-between;
+}
+
+@media (min-width: 768px) {
+  .contact-cta-box {
+    flex-direction: row;
+    align-items: center;
+    padding: 48px 56px;
+  }
+}
+
+.contact-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
