@@ -14,12 +14,12 @@ import { useReveal } from '../hooks/useReveal';
 import './HomePage.css';
 
 const PARTNER_LOGOS = [
-  { name: 'Echo Global Logistics', src: '/img/partners/echo.png' },
-  { name: 'J.B. Hunt', src: '/img/partners/jbhunt.svg' },
-  { name: 'Transplace', src: '/img/partners/transplace.svg' },
-  { name: 'Choptank Transport', src: '/img/partners/choptank.svg' },
-  { name: 'Simple Logistics', src: '/img/partners/simple.svg' },
-  { name: 'PGT Trucking', src: '/img/partners/pgt.png' },
+  { name: 'Echo Global Logistics', src: `${import.meta.env.BASE_URL}img/partners/echo.png` },
+  { name: 'J.B. Hunt', src: `${import.meta.env.BASE_URL}img/partners/jbhunt.svg` },
+  { name: 'Transplace', src: `${import.meta.env.BASE_URL}img/partners/transplace.svg` },
+  { name: 'Choptank Transport', src: `${import.meta.env.BASE_URL}img/partners/choptank.svg` },
+  { name: 'Simple Logistics', src: `${import.meta.env.BASE_URL}img/partners/simple.svg` },
+  { name: 'PGT Trucking', src: `${import.meta.env.BASE_URL}img/partners/pgt.png` },
 ];
 
 export function HomePage() {
@@ -133,7 +133,7 @@ export function HomePage() {
             </svg>
             <span className="showreel-thumb-wrap">
               <img
-                src="/img/home/logistics-showreel.jpg"
+                src={`${import.meta.env.BASE_URL}img/home/logistics-showreel.jpg`}
                 alt="Logistics Studio Overview"
                 width={96}
                 height={96}
@@ -177,8 +177,8 @@ export function HomePage() {
             </button>
             <video
               className="showreel-video-player"
-              src="/Indian_data.mp4"
-              poster="/img/home/logistics-showreel.jpg"
+              src={`${import.meta.env.BASE_URL}Indian_data.mp4`}
+              poster={`${import.meta.env.BASE_URL}img/home/logistics-showreel.jpg`}
               controls
               autoPlay
               playsInline
