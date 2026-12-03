@@ -1,14 +1,18 @@
+import { lazy, Suspense } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { EXPERTISE_AREAS, TECHNOLOGIES } from '../data/siteData';
-import { FooterPhysics } from './FooterPhysics';
 import './Footer.css';
+
+const FooterPhysics = lazy(() => import('./FooterPhysics').then((m) => ({ default: m.FooterPhysics })));
 
 export function Footer() {
   const { pathname } = useLocation();
 
   return (
     <footer className="site-footer">
-      <FooterPhysics key={pathname} />
+      <Suspense fallback={null}>
+        <FooterPhysics key={pathname} />
+      </Suspense>
       <div className="container">
         <div className="footer-grid">
           <div>

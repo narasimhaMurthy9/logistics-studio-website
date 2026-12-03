@@ -123,13 +123,12 @@ export function HomePage() {
               </text>
             </svg>
             <span className="showreel-thumb-wrap">
-              <video
-                src="/Indian_data.mp4"
-                poster="/img/home/logistics-showreel.jpg"
-                autoPlay
-                loop
-                muted
-                playsInline
+              <img
+                src="/img/home/logistics-showreel.jpg"
+                alt="Logistics Studio Overview"
+                width={96}
+                height={96}
+                decoding="async"
               />
               <span className="showreel-play-icon">
                 <Play size={22} fill="currentColor" style={{ marginLeft: 2 }} />
