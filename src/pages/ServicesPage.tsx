@@ -82,7 +82,14 @@ export function ServicesPage() {
     );
   }
 
-  const categories = ['All', 'EDI Services', 'Strategy & Development', 'Dedicated Teams', 'AI & Data Science', 'Modernization', 'Sustainability'];
+  const categories = [
+    'All',
+    'Freight Operations',
+    'Finance & Back Office',
+    'Conversation & Insight',
+    'Build & Automate',
+    'Engineering & Integration',
+  ];
   const filtered = selectedCategory === 'All' ? ALL_SERVICES : ALL_SERVICES.filter((s) => s.category === selectedCategory);
 
   return (

@@ -26,13 +26,22 @@ export function Header() {
     <>
       <header className={`site-header ${scrolled ? 'is-scrolled' : ''}`}>
         <div className="container header-inner">
-          <Link to="/" className="header-logo" aria-label="Logistics Studio Home">
-            <svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+          <Link to="/" className="header-logo" aria-label="Logistics Studio Home" style={{ gap: 10 }}>
+            <svg width="38" height="38" viewBox="0 0 34 34" fill="none" aria-hidden="true">
               <path d="M2 2H32V32H20V14H2V2Z" fill="#002ca0" />
               <rect x="2" y="18" width="14" height="14" fill="#f2652f" />
             </svg>
-            <span style={{ color: '#002ca0', lineHeight: 1.05, fontSize: 18 }}>
-              <span style={{ fontWeight: 600 }}>Logistics</span>{' '}
+            <span
+              style={{
+                display: 'flex',
+                flexDirection: 'column',
+                color: '#1368f6',
+                lineHeight: 0.96,
+                letterSpacing: '-0.03em',
+                fontSize: 20,
+              }}
+            >
+              <span style={{ fontWeight: 500 }}>Logistics</span>
               <span style={{ fontWeight: 300 }}>Studio</span>
             </span>
           </Link>

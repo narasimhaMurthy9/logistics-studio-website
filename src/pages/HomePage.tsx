@@ -13,6 +13,15 @@ import {
 import { useReveal } from '../hooks/useReveal';
 import './HomePage.css';
 
+const PARTNER_LOGOS = [
+  { name: 'Echo Global Logistics', src: '/img/partners/echo.png' },
+  { name: 'J.B. Hunt', src: '/img/partners/jbhunt.svg' },
+  { name: 'Transplace', src: '/img/partners/transplace.svg' },
+  { name: 'Choptank Transport', src: '/img/partners/choptank.svg' },
+  { name: 'Simple Logistics', src: '/img/partners/simple.svg' },
+  { name: 'PGT Trucking', src: '/img/partners/pgt.png' },
+];
+
 export function HomePage() {
   const [activeTestimonial, setActiveTestimonial] = useState(0);
   const [activeCaseIndex, setActiveCaseIndex] = useState(0);
@@ -87,7 +96,7 @@ export function HomePage() {
       {/* 1. HERO + SHOWREEL */}
       <section className="home-hero">
         <div className="container">
-          <div className="hero-eyebrow">AI-Powered Logistics Automation</div>
+          
           <h1 className="hero-headline">
             <Link to="/services/edi-services" className="underlined-link hero-underlined-word hero-line-primary">
               Automate the routine.
@@ -118,7 +127,7 @@ export function HomePage() {
               </defs>
               <text fill="#edad4f" fontSize="10" fontWeight="600" letterSpacing="2.8">
                 <textPath href="#showreelCirclePath">
-                  • LOGISTICS STUDIO • 14 YEARS IN LOGISTICS •
+                  • LOGISTICS STUDIO • 14 YEARS OF JOURNEY •
                 </textPath>
               </text>
             </svg>
@@ -178,7 +187,45 @@ export function HomePage() {
         </div>
       )}
 
-      {/* 2. WHAT WE DO */}
+      {/* 2. OUR PARTNERS */}
+      <section className="partners-section" aria-label="Our Partners">
+        <div className="container">
+          <div className="partners-header">
+            <div className="partners-eyebrow">
+              <span className="partners-bars" aria-hidden="true">
+                <span className="partners-bar" style={{ height: 10 }} />
+                <span className="partners-bar" style={{ height: 16 }} />
+                <span className="partners-bar" style={{ height: 12 }} />
+                <span className="partners-bar" style={{ height: 22 }} />
+              </span>
+              <span className="partners-eyebrow-text">Trusted Network</span>
+            </div>
+            <h2 className="h2">
+              Our <span style={{ color: 'var(--color-secondary)' }}>Partners</span>
+            </h2>
+          </div>
+
+          <div className="partners-marquee-wrap">
+            <div className="partners-fade-left" />
+            <div className="partners-fade-right" />
+            <div className="partners-marquee-track">
+              {[...PARTNER_LOGOS, ...PARTNER_LOGOS, ...PARTNER_LOGOS].map((logo, idx) => (
+                <img
+                  key={idx}
+                  src={logo.src}
+                  alt={logo.name}
+                  className="partner-logo-img"
+                  height={44}
+                  loading="lazy"
+                  decoding="async"
+                />
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 3. WHAT WE DO */}
       <section className="section-wrapper">
         <div
           ref={whatWeDoReveal.ref}
@@ -258,8 +305,8 @@ export function HomePage() {
           </div>
         </div>
 
-        {/* 4. 01 EDI SERVICES */}
-        <section className="section-wrapper" id="edi-services">
+        {/* 4. 01 AI & AUTOMATION SOLUTIONS */}
+        <section className="section-wrapper" id="ai-automation">
           <div
             ref={designReveal.ref}
             className={`container reveal ${designReveal.visible ? 'is-visible' : ''}`}
@@ -267,22 +314,22 @@ export function HomePage() {
             <div className="editorial-row">
               <div className="editorial-left pillar-node-anchor">
                 <a
-                  href="#edi-services"
-                  aria-label="Step 01 EDI Services"
+                  href="#ai-automation"
+                  aria-label="Step 01 AI & Automation Solutions"
                   className={`pillar-inline-node pillars-connector-node ${pillarProgress >= 0 ? 'is-reached' : ''} ${pillarProgress < 38 ? 'is-current' : ''}`}
                 >
                   <span className="pillars-connector-node-dot" />
                 </a>
                 <div className="editorial-sticky">
                   <span className="services-number">01</span>
-                  <h2 className="h2">EDI Services</h2>
+                  <h2 className="h2">AI & Automation Solutions</h2>
                 </div>
               </div>
               <div>
                 <p className="services-intro">
-                  We cover the whole EDI lifecycle—planning, onboarding, mapping, integration, connectivity, testing, support, full management, and modernization on the platforms you already run.
+                  Agents that remove manual work across Freight Operations, Finance & Back Office, Conversation & Insight, and Build & Automate.
                 </p>
-                <Link to="/services/edi-services" className="ronas-btn">
+                <Link to="/services" className="ronas-btn">
                   <span>View More</span>
                 </Link>
 
@@ -304,7 +351,7 @@ export function HomePage() {
           </div>
         </section>
 
-        {/* 5. 02 ENGINEERING & AI */}
+        {/* 5. 02 ENGINEERING & INTEGRATION SERVICES */}
         <section className="section-wrapper" id="engineering">
           <div
             ref={devReveal.ref}
@@ -314,21 +361,21 @@ export function HomePage() {
               <div className="editorial-left pillar-node-anchor">
                 <a
                   href="#engineering"
-                  aria-label="Step 02 Engineering"
+                  aria-label="Step 02 Engineering & Integration Services"
                   className={`pillar-inline-node pillars-connector-node ${pillarProgress >= 38 ? 'is-reached' : ''} ${pillarProgress >= 38 && pillarProgress < 80 ? 'is-current' : ''}`}
                 >
                   <span className="pillars-connector-node-dot" />
                 </a>
                 <div className="editorial-sticky">
                   <span className="services-number">02</span>
-                  <h2 className="h2">Engineering</h2>
+                  <h2 className="h2">Engineering & Integration Services</h2>
                 </div>
               </div>
               <div>
                 <p className="services-intro">
-                  Technology roadmaps, custom logistics software, dedicated domain-experienced teams, applied AI, and supply chain sustainability—planned and built by the same partner.
+                  Built around your systems — Enterprise TMS modules & APIs, Integration & EDI connectivity, Mobile Development, and 24/7 Technology & Support.
                 </p>
-                <Link to="/services/strategy-development" className="ronas-btn">
+                <Link to="/services/integration-edi" className="ronas-btn">
                   <span>View More</span>
                 </Link>
 

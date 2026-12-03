@@ -16,18 +16,18 @@ export function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div>
-            <h3 className="footer-heading">EDI & Services</h3>
+            <h3 className="footer-heading">AI & Services</h3>
             <ul className="footer-links">
-              <li><Link to="/services/edi-services" className="footer-link">EDI Services (Full Lifecycle)</Link></li>
-              <li><Link to="/services/edi-strategy-assessment" className="footer-link">EDI Strategy & Assessment</Link></li>
-              <li><Link to="/services/trading-partner-onboarding" className="footer-link">Trading Partner Onboarding</Link></li>
-              <li><Link to="/services/edi-mapping-translation" className="footer-link">EDI Mapping & Translation</Link></li>
-              <li><Link to="/services/edi-erp-wms-tms-integration" className="footer-link">ERP, WMS & TMS Integration</Link></li>
-              <li><Link to="/services/managed-edi-services" className="footer-link">Managed EDI Services</Link></li>
-              <li><Link to="/services/strategy-development" className="footer-link">Strategy & Development</Link></li>
-              <li><Link to="/services/dedicated-teams" className="footer-link">Dedicated Teams</Link></li>
-              <li><Link to="/services/ai-data-science" className="footer-link">AI & Data Science</Link></li>
-              <li><Link to="/services/legacy-migration-modernization" className="footer-link">Legacy Migration</Link></li>
+              <li><Link to="/services/loadboard-management-agent" className="footer-link">Loadboard Management Agent</Link></li>
+              <li><Link to="/services/email-to-order-agent" className="footer-link">Email-to-Order Agent</Link></li>
+              <li><Link to="/services/intelligent-pricing-engine" className="footer-link">Intelligent Pricing Engine</Link></li>
+              <li><Link to="/services/invoice-processing-agent" className="footer-link">Invoice Processing Agent</Link></li>
+              <li><Link to="/services/bol-pod-document-agent" className="footer-link">BOL, POD & Document Agent</Link></li>
+              <li><Link to="/services/tracking-exception-management" className="footer-link">Tracking & Exception Mgmt</Link></li>
+              <li><Link to="/services/agentic-ai-solutions" className="footer-link">Agentic AI Solutions</Link></li>
+              <li><Link to="/services/enterprise-solutions" className="footer-link">Enterprise Solutions</Link></li>
+              <li><Link to="/services/integration-edi" className="footer-link">Integration & EDI</Link></li>
+              <li><Link to="/services/mobile-development" className="footer-link">Mobile Development</Link></li>
               <li><Link to="/services" className="footer-link" style={{ color: 'var(--color-secondary)' }}>All services</Link></li>
             </ul>
           </div>
