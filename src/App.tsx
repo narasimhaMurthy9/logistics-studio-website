@@ -1,7 +1,6 @@
 import { lazy, Suspense, useEffect } from 'react';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { Header } from './components/Header';
-import { SocialSidebar } from './components/SocialSidebar';
 import { Footer } from './components/Footer';
 import { HomePage } from './pages/HomePage';
 
@@ -30,7 +29,6 @@ export function App() {
     <BrowserRouter basename={import.meta.env.BASE_URL}>
       <ScrollToTop />
       <Header />
-      <SocialSidebar />
       <main>
         <Suspense fallback={null}>
           <Routes>

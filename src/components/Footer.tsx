@@ -38,9 +38,6 @@ export function Footer() {
               <li><Link to="/how-we-work" className="footer-link">How we work</Link></li>
               <li><Link to="/about" className="footer-link">Why LogisticsStudio</Link></li>
               <li><Link to="/cases" className="footer-link">Solutions & Cases</Link></li>
-              <li><Link to="/design-projects" className="footer-link">Blueprints</Link></li>
-              <li><Link to="/pricing" className="footer-link">Engagement Models</Link></li>
-              <li><Link to="/blog" className="footer-link">Insights</Link></li>
               <li><Link to="/contact" className="footer-link">Contact</Link></li>
             </ul>
           </div>
@@ -78,15 +75,9 @@ export function Footer() {
 
           <div className="footer-contact-block">
             <div>
-              <span className="footer-contact-label">Tagline</span>
-              <div className="footer-contact-value" style={{ color: 'var(--color-accent-amber)' }}>
-                Innovate, Automate & Predict
-              </div>
-            </div>
-            <div>
               <span className="footer-contact-label">Write</span>
               <a href="mailto:hello@logisticsstudio.com" className="footer-contact-value">
-                hello@logisticsstudio.com
+                test@logisticsstudio.com
               </a>
             </div>
             <div>
