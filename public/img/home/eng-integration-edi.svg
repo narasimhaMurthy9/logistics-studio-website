@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" rx="16" fill="#051136"/>
+  <!-- Left: Trading Partners -->
+  <rect x="64" y="88" width="180" height="84" rx="12" fill="#0c2466" stroke="#1368f6" stroke-width="1.5"/>
+  <text x="154" y="124" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Shippers &amp; 3PLs</text>
+  <text x="154" y="146" text-anchor="middle" fill="#93c5fd" font-family="Inter,system-ui,sans-serif" font-size="11">AS2 • SFTP • VAN</text>
+
+  <rect x="64" y="208" width="180" height="84" rx="12" fill="#0c2466" stroke="#1368f6" stroke-width="1.5"/>
+  <text x="154" y="244" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Carriers &amp; Ocean</text>
+  <text x="154" y="266" text-anchor="middle" fill="#93c5fd" font-family="Inter,system-ui,sans-serif" font-size="11">X12 • EDIFACT • JSON</text>
+
+  <rect x="64" y="328" width="180" height="84" rx="12" fill="#0c2466" stroke="#1368f6" stroke-width="1.5"/>
+  <text x="154" y="364" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Retail &amp; WMS</text>
+  <text x="154" y="386" text-anchor="middle" fill="#93c5fd" font-family="Inter,system-ui,sans-serif" font-size="11">850 • 856 • 940 • 945</text>
+
+  <!-- Connectors -->
+  <path d="M244 130 H322 M244 250 H322 M244 370 H322" stroke="#1368f6" stroke-width="3"/>
+  <path d="M478 250 H556" stroke="#f2652f" stroke-width="3"/>
+
+  <!-- Center EDI Hub -->
+  <rect x="322" y="110" width="156" height="280" rx="18" fill="#1368f6"/>
+  <text x="400" y="156" text-anchor="middle" fill="#dbeafe" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">EDI / API HUB</text>
+  <rect x="340" y="176" width="120" height="36" rx="8" fill="#081c54"/>
+  <text x="400" y="199" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">BizTalk</text>
+  <rect x="340" y="222" width="120" height="36" rx="8" fill="#081c54"/>
+  <text x="400" y="245" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">Cleo</text>
+  <rect x="340" y="268" width="120" height="36" rx="8" fill="#081c54"/>
+  <text x="400" y="291" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">IBM Sterling</text>
+  <rect x="340" y="314" width="120" height="36" rx="8" fill="#081c54"/>
+  <text x="400" y="337" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">CData</text>
+
+  <!-- Right: Target Systems -->
+  <rect x="556" y="128" width="180" height="244" rx="16" fill="#ffffff"/>
+  <text x="580" y="164" fill="#f2652f" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">997 / 999 VERIFIED</text>
+  <text x="580" y="192" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">TMS / ERP / WMS</text>
+  <rect x="580" y="216" width="132" height="34" rx="8" fill="#f1f5f9"/>
+  <text x="596" y="238" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">204 Load Tender</text>
+  <rect x="580" y="260" width="132" height="34" rx="8" fill="#f1f5f9"/>
+  <text x="596" y="282" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">214 Status Sync</text>
+  <rect x="580" y="304" width="132" height="34" rx="8" fill="#f1f5f9"/>
+  <text x="596" y="326" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">210 Freight Bill</text>
+</svg>

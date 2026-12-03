@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" rx="16" fill="#f4f7fb"/>
+  <rect x="64" y="64" width="248" height="372" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="90" y="106" fill="#64748b" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">LEGACY ENVIRONMENT</text>
+  <text x="90" y="132" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Parallel Operations</text>
+  <rect x="90" y="160" width="196" height="52" rx="8" fill="#f1f5f9"/>
+  <text x="108" y="191" fill="#334155" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">BizTalk Server</text>
+  <rect x="90" y="226" width="196" height="52" rx="8" fill="#f1f5f9"/>
+  <text x="108" y="257" fill="#334155" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Legacy Cleo / VAN</text>
+  <rect x="90" y="292" width="196" height="52" rx="8" fill="#f1f5f9"/>
+  <text x="108" y="323" fill="#334155" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">In-House EDI Scripts</text>
+  <text x="90" y="392" fill="#4ade80" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">● Live Partners Protected</text>
+
+  <!-- Phased Wave Arrows -->
+  <path d="M328 186 H472" stroke="#1368f6" stroke-width="3" stroke-dasharray="6 4"/>
+  <path d="M328 252 H472" stroke="#f2652f" stroke-width="3.5"/>
+  <path d="M328 318 H472" stroke="#1368f6" stroke-width="3" stroke-dasharray="6 4"/>
+  <rect x="348" y="234" width="104" height="36" rx="18" fill="#081c54"/>
+  <text x="400" y="256" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">WAVE CUTOVER</text>
+
+  <!-- Modern Target -->
+  <rect x="488" y="64" width="248" height="372" rx="16" fill="#081c54"/>
+  <text x="514" y="106" fill="#edad4f" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">MODERN CLOUD STACK</text>
+  <text x="514" y="132" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Zero-Downtime</text>
+  <rect x="514" y="160" width="196" height="52" rx="8" fill="#102d7a"/>
+  <text x="532" y="191" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Cloud EDI &amp; AS2</text>
+  <rect x="514" y="226" width="196" height="52" rx="8" fill="#1368f6"/>
+  <text x="532" y="257" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Terraform IaC</text>
+  <rect x="514" y="292" width="196" height="52" rx="8" fill="#102d7a"/>
+  <text x="532" y="323" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">REST / API Bridges</text>
+  <text x="514" y="392" fill="#93c5fd" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">✓ Documented &amp; Auditable</text>
+</svg>

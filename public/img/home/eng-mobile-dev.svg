@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" rx="16" fill="#f4f7fb"/>
+  <!-- Left Phone: Driver App -->
+  <rect x="136" y="44" width="236" height="412" rx="32" fill="#081c54" stroke="#1e3a8a" stroke-width="4"/>
+  <rect x="152" y="64" width="204" height="372" rx="22" fill="#ffffff"/>
+  <rect x="218" y="74" width="72" height="10" rx="5" fill="#081c54"/>
+  <text x="172" y="114" fill="#1368f6" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700">DRIVER MOBILE • iOS &amp; ANDROID</text>
+  <text x="172" y="136" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="700">Load #LD-9042</text>
+  <!-- Route card inside phone -->
+  <rect x="172" y="154" width="164" height="96" rx="12" fill="#081c54"/>
+  <text x="188" y="180" fill="#edad4f" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700">IN TRANSIT • 42 MI LEFT</text>
+  <text x="188" y="204" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Chicago → Dallas</text>
+  <rect x="188" y="220" width="132" height="8" rx="4" fill="#1e3a8a"/>
+  <rect x="188" y="220" width="96" height="8" rx="4" fill="#f2652f"/>
+  <!-- Action buttons -->
+  <rect x="172" y="268" width="164" height="44" rx="10" fill="#eef2ff"/>
+  <text x="254" y="295" text-anchor="middle" fill="#1368f6" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">Capture POD Photo</text>
+  <rect x="172" y="324" width="164" height="44" rx="10" fill="#f2652f"/>
+  <text x="254" y="351" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">Send 214 Arrival</text>
+  <text x="254" y="402" text-anchor="middle" fill="#64748b" font-family="Inter,system-ui,sans-serif" font-size="11">Offline-first ELD &amp; GPS Sync</text>
+
+  <!-- Right Tablet: Warehouse Scanner App -->
+  <rect x="424" y="92" width="268" height="320" rx="22" fill="#081c54"/>
+  <rect x="440" y="108" width="236" height="288" rx="14" fill="#0f2b75"/>
+  <text x="462" y="142" fill="#4ade80" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">WAREHOUSE WMS APP</text>
+  <text x="462" y="168" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Dock &amp; Pallet Scan</text>
+  <rect x="462" y="190" width="192" height="72" rx="10" fill="#06143a"/>
+  <text x="480" y="218" fill="#93c5fd" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600">ASN 856 RECEIVING</text>
+  <text x="480" y="242" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="700">24 / 24 Pallets Scanned</text>
+  <rect x="462" y="280" width="192" height="44" rx="8" fill="#1368f6"/>
+  <text x="558" y="307" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">Trigger 944 Receipt ✓</text>
+  <text x="462" y="360" fill="#cbd5e1" font-family="Inter,system-ui,sans-serif" font-size="11">Barcode • RFID • Zebra Ready</text>
+</svg>

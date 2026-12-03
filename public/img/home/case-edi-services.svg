@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" rx="16" fill="#f4f7fb"/>
+  <rect x="48" y="48" width="704" height="504" rx="18" fill="#ffffff" stroke="#dbe3f0" stroke-width="1.5"/>
+  <!-- Top Bar -->
+  <rect x="48" y="48" width="704" height="64" rx="18" fill="#081c54"/>
+  <text x="84" y="86" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="700">EDI SERVICES • PARTNER ONBOARDING &amp; 997/999 CONTROL</text>
+  <rect x="576" y="66" width="144" height="28" rx="14" fill="#22c55e" opacity="0.2" stroke="#4ade80"/>
+  <text x="648" y="84" text-anchor="middle" fill="#4ade80" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">400+ PARTNERS</text>
+
+  <!-- Partner Network Graph -->
+  <rect x="80" y="140" width="388" height="260" rx="14" fill="#051136"/>
+  <!-- Connection Lines -->
+  <path d="M274 270 L146 196 M274 270 L146 344 M274 270 L402 196 M274 270 L402 344" stroke="#1368f6" stroke-width="2.5"/>
+  <!-- Center Hub -->
+  <circle cx="274" cy="270" r="46" fill="#1368f6" stroke="#ffffff" stroke-width="3"/>
+  <text x="274" y="266" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">EDI</text>
+  <text x="274" y="284" text-anchor="middle" fill="#dbeafe" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="600">AS2 / SFTP</text>
+  <!-- Partner Nodes -->
+  <rect x="96" y="172" width="100" height="44" rx="10" fill="#0f2b75" stroke="#4ade80"/>
+  <text x="146" y="198" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">3PL • 204</text>
+  <rect x="96" y="322" width="100" height="44" rx="10" fill="#0f2b75" stroke="#4ade80"/>
+  <text x="146" y="348" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">Carrier • 214</text>
+  <rect x="352" y="172" width="100" height="44" rx="10" fill="#0f2b75" stroke="#edad4f"/>
+  <text x="402" y="198" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">Retail • 856</text>
+  <rect x="352" y="322" width="100" height="44" rx="10" fill="#0f2b75" stroke="#f2652f"/>
+  <text x="402" y="348" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">WMS • 945</text>
+
+  <!-- Right Compliance Feed -->
+  <rect x="492" y="140" width="228" height="260" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="514" y="174" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">997 / 999 COMPLIANCE</text>
+  <rect x="514" y="194" width="184" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="530" y="214" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">X12 204 → 997 ACK</text>
+  <text x="530" y="230" fill="#16a34a" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600">Accepted • 18ms</text>
+  <rect x="514" y="252" width="184" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="530" y="272" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">X12 856 → 999 ACK</text>
+  <text x="530" y="288" fill="#16a34a" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600">Zero Chargebacks</text>
+  <rect x="514" y="310" width="184" height="46" rx="8" fill="#081c54"/>
+  <text x="530" y="330" fill="#edad4f" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">AS2 Certs Monitored</text>
+  <text x="530" y="346" fill="#cbd5e1" font-family="Inter,system-ui,sans-serif" font-size="11">BizTalk • Cleo • Sterling</text>
+
+  <!-- Bottom Metrics -->
+  <rect x="80" y="422" width="200" height="98" rx="12" fill="#eef2ff"/>
+  <text x="102" y="454" fill="#1368f6" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">ONBOARDING SPEED</text>
+  <text x="102" y="492" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="700">3x Faster</text>
+  <rect x="300" y="422" width="200" height="98" rx="12" fill="#fff7ed"/>
+  <text x="322" y="454" fill="#f2652f" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">CERT RENEWALS</text>
+  <text x="322" y="492" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="700">0 Missed</text>
+  <rect x="520" y="422" width="200" height="98" rx="12" fill="#f0fdf4"/>
+  <text x="542" y="454" fill="#16a34a" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">SLA MONITORING</text>
+  <text x="542" y="492" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="700">24 / 7 Live</text>
+</svg>

@@ -1,6 +1,5 @@
 import { lazy, Suspense } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { EXPERTISE_AREAS, TECHNOLOGIES } from '../data/siteData';
 import './Footer.css';
 
 const FooterPhysics = lazy(() => import('./FooterPhysics').then((m) => ({ default: m.FooterPhysics })));
@@ -16,18 +15,12 @@ export function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div>
-            <h3 className="footer-heading">AI & Services</h3>
+            <h3 className="footer-heading">Services</h3>
             <ul className="footer-links">
-              <li><Link to="/services/loadboard-management-agent" className="footer-link">Loadboard Management Agent</Link></li>
-              <li><Link to="/services/email-to-order-agent" className="footer-link">Email-to-Order Agent</Link></li>
-              <li><Link to="/services/intelligent-pricing-engine" className="footer-link">Intelligent Pricing Engine</Link></li>
-              <li><Link to="/services/invoice-processing-agent" className="footer-link">Invoice Processing Agent</Link></li>
-              <li><Link to="/services/bol-pod-document-agent" className="footer-link">BOL, POD & Document Agent</Link></li>
-              <li><Link to="/services/tracking-exception-management" className="footer-link">Tracking & Exception Mgmt</Link></li>
-              <li><Link to="/services/agentic-ai-solutions" className="footer-link">Agentic AI Solutions</Link></li>
+              <li><Link to="/services/loadboard-management-agent" className="footer-link">AI &amp; Automation</Link></li>
               <li><Link to="/services/enterprise-solutions" className="footer-link">Enterprise Solutions</Link></li>
-              <li><Link to="/services/integration-edi" className="footer-link">Integration & EDI</Link></li>
-              <li><Link to="/services/mobile-development" className="footer-link">Mobile Development</Link></li>
+              <li><Link to="/services/integration-edi" className="footer-link">Integration &amp; EDI</Link></li>
+              <li><Link to="/services/legacy-migration-modernization" className="footer-link">Legacy Migration</Link></li>
               <li><Link to="/services" className="footer-link" style={{ color: 'var(--color-secondary)' }}>All services</Link></li>
             </ul>
           </div>
@@ -37,39 +30,17 @@ export function Footer() {
             <ul className="footer-links">
               <li><Link to="/how-we-work" className="footer-link">How we work</Link></li>
               <li><Link to="/about" className="footer-link">Why LogisticsStudio</Link></li>
-              <li><Link to="/cases" className="footer-link">Solutions & Cases</Link></li>
+              <li><Link to="/cases" className="footer-link">Solutions &amp; Cases</Link></li>
               <li><Link to="/contact" className="footer-link">Contact</Link></li>
             </ul>
           </div>
 
           <div>
-            <h3 className="footer-heading">Logistics Focus</h3>
+            <h3 className="footer-heading">Platforms &amp; Standards</h3>
             <ul className="footer-links">
-              {EXPERTISE_AREAS.map((area) => (
-                <li key={area.slug}>
-                  <Link to={`/expertise/${area.slug}`} className="footer-link">
-                    {area.name}
-                  </Link>
-                </li>
-              ))}
-              <li>
-                <Link to="/expertise" className="footer-link" style={{ color: 'var(--color-secondary)' }}>
-                  Standards & X12 Docs
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 className="footer-heading">Platforms & Tech</h3>
-            <ul className="footer-links">
-              {TECHNOLOGIES.map((tech) => (
-                <li key={tech.slug}>
-                  <Link to={`/technologies/${tech.slug}`} className="footer-link">
-                    {tech.name}
-                  </Link>
-                </li>
-              ))}
+              <li><Link to="/technologies" className="footer-link">EDI Platforms &amp; Stack</Link></li>
+              <li><Link to="/expertise" className="footer-link">Logistics &amp; X12 Standards</Link></li>
+              <li><Link to="/pricing" className="footer-link">Engagement Models</Link></li>
             </ul>
           </div>
 

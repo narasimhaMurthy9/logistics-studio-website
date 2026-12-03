@@ -177,7 +177,7 @@ export function HomePage() {
             </button>
             <video
               className="showreel-video-player"
-              src={`${import.meta.env.BASE_URL}Indian_data.mp4`}
+              src={`${import.meta.env.BASE_URL}Logistics_Studio_Showreel_SFX.mp4`}
               poster={`${import.meta.env.BASE_URL}img/home/logistics-showreel.jpg`}
               controls
               autoPlay
@@ -191,7 +191,7 @@ export function HomePage() {
       <section className="partners-section" aria-label="Our Partners">
         <div className="container">
           <div className="partners-header">
-            <div className="partners-eyebrow">
+            {/* <div className="partners-eyebrow">
               <span className="partners-bars" aria-hidden="true">
                 <span className="partners-bar" style={{ height: 10 }} />
                 <span className="partners-bar" style={{ height: 16 }} />
@@ -199,9 +199,9 @@ export function HomePage() {
                 <span className="partners-bar" style={{ height: 22 }} />
               </span>
               <span className="partners-eyebrow-text">Trusted Network</span>
-            </div>
+            </div> */}
             <h2 className="h2">
-              Our <span style={{ color: 'var(--color-secondary)' }}>Partners</span>
+              Our <span style={{ color: 'var(--color-secondary)' }}> Trusted Clients</span>
             </h2>
           </div>
 
