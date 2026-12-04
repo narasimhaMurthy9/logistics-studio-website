@@ -1,4 +1,4 @@
-/* 1. Hero Section (Light Brand Surface + AI & Logistics Network Backdrop) */
+/* 1. Hero Section (Deep Navy Brand Surface + Spinning Globe & Network Backdrop) */
 .home-hero {
   position: relative;
   min-height: calc(100vh - var(--header-height));
@@ -9,11 +9,19 @@
   text-align: center;
   padding: 56px 0 190px;
   background:
-    radial-gradient(circle at 18% 22%, rgba(19, 104, 246, 0.08) 0%, transparent 46%),
-    radial-gradient(circle at 84% 76%, rgba(242, 101, 47, 0.07) 0%, transparent 44%),
-    linear-gradient(180deg, #f5f8ff 0%, #ffffff 58%, #f4f7fc 100%);
-  color: var(--color-ink);
+    radial-gradient(circle at 78% 54%, rgba(2, 6, 20, 0.68) 0%, rgba(2, 6, 20, 0.36) 36%, transparent 64%),
+    linear-gradient(270deg, rgba(2, 6, 20, 0.55) 0%, rgba(2, 6, 20, 0.16) 44%, transparent 72%),
+    radial-gradient(circle at 78% 54%, rgba(19, 104, 246, 0.22) 0%, transparent 48%),
+    linear-gradient(135deg, #061338 0%, #081c54 55%, #051136 100%);
+  color: #ffffff;
   overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .home-hero {
+    text-align: left;
+    padding: 56px 0 110px;
+  }
 }
 
 /* Animated Moving Freight Truck in Hero */
@@ -105,13 +113,20 @@
   line-height: 1.18;
   font-weight: 800;
   letter-spacing: -0.025em;
-  color: var(--color-ink);
+  color: #ffffff;
   margin: 0 auto;
-  max-width: 980px;
+  max-width: 760px;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.55), 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
+@media (min-width: 768px) {
+  .hero-headline {
+    margin: 0;
+  }
 }
 
 .hero-line-primary {
-  color: var(--color-brand);
+  color: #ffffff;
   font-weight: 800;
 }
 
@@ -119,33 +134,31 @@
   color: var(--color-secondary);
   font-style: normal;
   font-weight: 800;
-  background: linear-gradient(
-    180deg,
-    transparent 56%,
-    rgba(237, 173, 79, 0.26) 56%,
-    rgba(237, 173, 79, 0.26) 90%,
-    transparent 90%
-  );
-  padding: 0 10px 6px;
-  border-radius: 4px;
 }
 
 .hero-subheading {
   margin: 24px auto 0;
-  max-width: 680px;
+  max-width: 600px;
   font-size: clamp(16px, 1.5vw, 20px);
   line-height: 1.6;
-  color: var(--color-muted);
+  color: rgba(255, 255, 255, 0.86);
   font-weight: 400;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+
+@media (min-width: 768px) {
+  .hero-subheading {
+    margin: 24px 0 0;
+  }
 }
 
 .hero-underlined-word {
   display: inline-block;
-  margin: 0 8px 10px;
+  margin: 0 8px 10px 0;
   padding-bottom: 6px;
 }
 
-/* Showreel Circular Trigger at Bottom Center */
+/* Showreel Circular Trigger */
 .showreel-wrapper {
   position: absolute;
   bottom: 8vh;
@@ -153,40 +166,56 @@
   transform: translateX(-50%);
 }
 
+@media (min-width: 768px) {
+  .showreel-wrapper {
+    left: 78%;
+    top: 54%;
+    right: auto;
+    bottom: auto;
+    transform: translate(-50%, -50%);
+  }
+}
+
 .showreel-btn {
   position: relative;
-  width: 140px;
-  height: 140px;
+  width: 148px;
+  height: 148px;
   border-radius: 50%;
-  border: none;
-  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(6, 19, 56, 0.92);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 18px 44px rgba(3, 10, 32, 0.68);
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 0;
-  transition: transform 0.35s var(--transition-ease);
+  transition: transform 0.35s var(--transition-ease), border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .showreel-btn:hover {
   transform: scale(1.06);
+  border-color: rgba(237, 173, 79, 0.75);
+  box-shadow: 0 22px 52px rgba(3, 10, 32, 0.8);
 }
 
 .showreel-ring {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  inset: 4px;
+  width: calc(100% - 8px);
+  height: calc(100% - 8px);
   animation: showreel-rotate 18s linear infinite;
 }
 
 .showreel-thumb-wrap {
-  width: 96px;
-  height: 96px;
+  width: 82px;
+  height: 82px;
   border-radius: 50%;
   overflow: hidden;
   position: relative;
-  box-shadow: 0 10px 28px rgba(3, 3, 15, 0.18);
+  background: radial-gradient(circle at 32% 28%, #1368f6 0%, #081c54 88%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 8px 24px rgba(3, 10, 32, 0.45);
 }
 
 .showreel-thumb-wrap img,
@@ -194,6 +223,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  opacity: 0.18;
 }
 
 .showreel-play-icon {
@@ -202,13 +232,13 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(3, 3, 15, 0.25);
+  background: transparent;
   color: #ffffff;
-  transition: background-color 0.25s ease;
+  transition: background-color 0.25s ease, transform 0.25s ease;
 }
 
 .showreel-btn:hover .showreel-play-icon {
-  background: rgba(38, 160, 248, 0.45);
+  background: rgba(242, 101, 47, 0.88);
 }
 
 /* Showreel Modal */
@@ -554,13 +584,22 @@
     aspect-ratio: auto;
     height: 100%;
     opacity: 0;
+    transform: translateY(16px) scale(0.96);
+    clip-path: inset(6% 0 6% 0 round 8px);
     pointer-events: none;
-    transition: opacity 0.32s var(--transition-ease);
-    box-shadow: 0 18px 40px rgba(8, 28, 84, 0.16);
+    transition:
+      opacity 0.58s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+      clip-path 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.58s cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: 0 10px 24px rgba(8, 28, 84, 0.08);
   }
 
   .service-detail-item:hover .service-detail-img {
     opacity: 1;
+    transform: translateY(0) scale(1);
+    clip-path: inset(0 0 0 0 round 8px);
+    box-shadow: 0 22px 48px rgba(8, 28, 84, 0.2);
   }
 }
 
@@ -568,11 +607,12 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.55s var(--transition-ease);
+  transform: scale(1.08);
+  transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .service-detail-item:hover .service-detail-img img {
-  transform: scale(1.04);
+  transform: scale(1);
 }
 
 .service-detail-title {

@@ -1,13 +1,17 @@
 import { useEffect, useRef } from 'react';
 
-interface NetNode {
-  x: number;
-  y: number;
-  vx: number;
-  vy: number;
-  r: number;
-  pulse: number;
-  isAccent: boolean;
+type Vec3 = [number, number, number];
+
+// Procedural multi-harmonic continental mask for realistic Earth landmasses
+function isContinent(lat: number, lon: number): boolean {
+  // Americas, Europe/Africa, Asia-Pacific approximation using spherical harmonics
+  const n1 = Math.sin(lon * 1.4 + 0.6) * Math.cos(lat * 1.5 - 0.2);
+  const n2 = 0.55 * Math.sin(lon * 2.8 - 1.1) * Math.sin(lat * 2.4 + 0.4);
+  const n3 = 0.32 * Math.cos(lon * 4.9 + lat * 3.7);
+  const n4 = 0.18 * Math.sin(lon * 8.1 - lat * 6.2);
+  // Polar cap suppression except Greenland/north
+  const polarFade = Math.abs(lat) > 1.28 ? -0.5 : 0;
+  return n1 + n2 + n3 + n4 + polarFade > 0.12;
 }
 
 export function HeroAutomationCanvas() {
@@ -40,114 +44,194 @@ export function HeroAutomationCanvas() {
     const ro = new ResizeObserver(resize);
     if (canvas.parentElement) ro.observe(canvas.parentElement);
 
-    const nodes: NetNode[] = Array.from({ length: 90 }, () => ({
-      x: Math.random(),
+    // 1. Dense surface points for continents
+    const landPoints: Vec3[] = [];
+    const totalSamples = 3200;
+    const goldenAngle = Math.PI * (3 - Math.sqrt(5));
+    for (let i = 0; i < totalSamples; i++) {
+      const y = 1 - (i / (totalSamples - 1)) * 2;
+      const rAtY = Math.sqrt(1 - y * y);
+      const theta = goldenAngle * i;
+      const x = Math.cos(theta) * rAtY;
+      const z = Math.sin(theta) * rAtY;
+      const lat = Math.asin(Math.max(-1, Math.min(1, y)));
+      const lon = Math.atan2(z, x);
+      if (isContinent(lat, lon)) {
+        landPoints.push([x, y, z]);
+      }
+    }
+
+    // 2. Outer polygonal geodesic wireframe cage around the globe
+    const cageVerts: Vec3[] = [];
+    const cageSamples = 42;
+    for (let i = 0; i < cageSamples; i++) {
+      const y = 1 - (i / (cageSamples - 1)) * 2;
+      const rAtY = Math.sqrt(1 - y * y);
+      const theta = goldenAngle * i;
+      cageVerts.push([Math.cos(theta) * rAtY, y, Math.sin(theta) * rAtY]);
+    }
+    const cageEdges: [number, number][] = [];
+    for (let i = 0; i < cageVerts.length; i++) {
+      for (let j = i + 1; j < cageVerts.length; j++) {
+        const d = Math.hypot(
+          cageVerts[i][0] - cageVerts[j][0],
+          cageVerts[i][1] - cageVerts[j][1],
+          cageVerts[i][2] - cageVerts[j][2]
+        );
+        if (d < 0.78) {
+          cageEdges.push([i, j]);
+        }
+      }
+    }
+
+    // 3. Ambient floating dots around the right/sky
+    const ambientDots = Array.from({ length: 75 }, () => ({
+      x: 0.35 + Math.random() * 0.65,
       y: Math.random(),
-      vx: (Math.random() - 0.5) * 0.0004,
-      vy: (Math.random() - 0.5) * 0.00035,
-      r: 1.2 + Math.random() * 2.1,
-      pulse: Math.random() * Math.PI * 2,
-      isAccent: Math.random() > 0.84,
+      r: 0.8 + Math.random() * 1.6,
+      alpha: 0.2 + Math.random() * 0.55,
+      phase: Math.random() * Math.PI * 2,
+      vx: (Math.random() - 0.5) * 0.00018,
+      vy: (Math.random() - 0.5) * 0.00018,
     }));
 
-    let mouseX = -1;
-    let mouseY = -1;
-
-    const onMouseMove = (e: MouseEvent) => {
-      const rect = canvas.getBoundingClientRect();
-      mouseX = (e.clientX - rect.left) / Math.max(1, rect.width);
-      mouseY = (e.clientY - rect.top) / Math.max(1, rect.height);
-    };
-    const onMouseLeave = () => {
-      mouseX = -1;
-      mouseY = -1;
-    };
-    window.addEventListener('mousemove', onMouseMove, { passive: true });
-    window.addEventListener('mouseleave', onMouseLeave, { passive: true });
-
-    let tick = 0;
+    let startTime = performance.now();
+    let lastTime = startTime;
     let rafId = 0;
 
-    const render = () => {
-      tick += 1;
+    const rotateY = ([x, y, z]: Vec3, a: number): Vec3 => {
+      const c = Math.cos(a);
+      const s = Math.sin(a);
+      return [x * c - z * s, y, x * s + z * c];
+    };
+
+    const rotateX = ([x, y, z]: Vec3, a: number): Vec3 => {
+      const c = Math.cos(a);
+      const s = Math.sin(a);
+      return [x, y * c - z * s, y * s + z * c];
+    };
+
+    const render = (now: number) => {
+      const elapsedSec = (now - startTime) * 0.001;
+      const dt = Math.min(0.05, (now - lastTime) * 0.001);
+      lastTime = now;
+
       ctx.save();
       ctx.scale(dpr, dpr);
       ctx.clearRect(0, 0, width, height);
 
       const isCompact = width < 768;
-      const maxDist = isCompact ? 110 : 155;
-      const cursorDist = 180;
+      const globeR = isCompact
+        ? Math.min(width * 0.45, 220)
+        : Math.min(Math.max(width * 0.28, 260), 400);
+      const cx = isCompact ? width * 0.72 : width * 0.78;
+      const cy = isCompact ? height * 0.6 : height * 0.54;
 
-      // Update positions
-      for (const n of nodes) {
-        if (!prefersReducedMotion) {
-          n.x += n.vx;
-          n.y += n.vy;
-          if (n.x < 0 || n.x > 1) n.vx *= -1;
-          if (n.y < 0 || n.y > 1) n.vy *= -1;
-        }
-      }
+      // Calm, visibly smooth 360-degree clockwise continuous rotation
+      const yaw = prefersReducedMotion ? -0.35 : -0.75 - elapsedSec * 0.022;
+      const pitch = 0.24;
 
-      // Draw connecting lines between nearby dots
-      ctx.lineWidth = 0.9;
-      for (let i = 0; i < nodes.length; i++) {
-        const ax = nodes[i].x * width;
-        const ay = nodes[i].y * height;
+      // 1. Deep blue atmospheric aura behind the globe
+      const aura = ctx.createRadialGradient(cx, cy, globeR * 0.55, cx, cy, globeR * 1.45);
+      aura.addColorStop(0, 'rgba(19, 104, 246, 0.34)');
+      aura.addColorStop(0.55, 'rgba(19, 104, 246, 0.12)');
+      aura.addColorStop(1, 'rgba(6, 21, 63, 0)');
+      ctx.fillStyle = aura;
+      ctx.beginPath();
+      ctx.arc(cx, cy, globeR * 1.45, 0, Math.PI * 2);
+      ctx.fill();
 
-        for (let j = i + 1; j < nodes.length; j++) {
-          const bx = nodes[j].x * width;
-          const by = nodes[j].y * height;
-          const d = Math.hypot(ax - bx, ay - by);
-          if (d < maxDist) {
-            const alpha = (1 - d / maxDist) * 0.18;
-            ctx.strokeStyle = `rgba(19, 104, 246, ${alpha.toFixed(2)})`;
-            ctx.beginPath();
-            ctx.moveTo(ax, ay);
-            ctx.lineTo(bx, by);
-            ctx.stroke();
-          }
-        }
+      // 2. Globe Ocean Sphere
+      const sphereGrad = ctx.createRadialGradient(
+        cx - globeR * 0.3,
+        cy - globeR * 0.25,
+        globeR * 0.1,
+        cx,
+        cy,
+        globeR
+      );
+      sphereGrad.addColorStop(0, '#0f3c9c');
+      sphereGrad.addColorStop(0.55, '#092469');
+      sphereGrad.addColorStop(1, '#05143d');
+      ctx.fillStyle = sphereGrad;
+      ctx.beginPath();
+      ctx.arc(cx, cy, globeR, 0, Math.PI * 2);
+      ctx.fill();
 
-        // Interactive cursor connections
-        if (mouseX >= 0 && mouseY >= 0) {
-          const mx = mouseX * width;
-          const my = mouseY * height;
-          const dm = Math.hypot(ax - mx, ay - my);
-          if (dm < cursorDist) {
-            const alpha = (1 - dm / cursorDist) * 0.34;
-            ctx.strokeStyle = `rgba(242, 101, 47, ${alpha.toFixed(2)})`;
-            ctx.beginPath();
-            ctx.moveTo(ax, ay);
-            ctx.lineTo(mx, my);
-            ctx.stroke();
-          }
-        }
-      }
+      // Subtle rim light on sphere edge
+      ctx.strokeStyle = 'rgba(56, 189, 248, 0.32)';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.arc(cx, cy, globeR, 0, Math.PI * 2);
+      ctx.stroke();
 
-      // Draw glowing brand-colored dots
-      for (const n of nodes) {
-        const nx = n.x * width;
-        const ny = n.y * height;
-        const tw = 0.6 + 0.4 * Math.sin(tick * 0.03 + n.pulse);
+      // 3. Glowing Continent Landmasses (front hemisphere)
+      for (const pt of landPoints) {
+        const r = rotateX(rotateY(pt, yaw), pitch);
+        if (r[2] < 0) continue;
 
-        if (n.isAccent) {
-          ctx.fillStyle = `rgba(242, 101, 47, ${(0.16 * tw).toFixed(2)})`;
-          ctx.beginPath();
-          ctx.arc(nx, ny, n.r * 2.6, 0, Math.PI * 2);
-          ctx.fill();
-
-          ctx.fillStyle = `rgba(242, 101, 47, ${(0.72 * tw).toFixed(2)})`;
-        } else {
-          ctx.fillStyle = `rgba(19, 104, 246, ${(0.14 * tw).toFixed(2)})`;
-          ctx.beginPath();
-          ctx.arc(nx, ny, n.r * 2.2, 0, Math.PI * 2);
-          ctx.fill();
-
-          ctx.fillStyle = `rgba(0, 44, 160, ${(0.58 * tw).toFixed(2)})`;
-        }
-
+        const depth = r[2]; // 0..1
+        const sx = cx + r[0] * globeR;
+        const sy = cy - r[1] * globeR;
+        const alpha = 0.22 + depth * 0.62;
+        ctx.fillStyle = `rgba(56, 152, 255, ${alpha.toFixed(2)})`;
         ctx.beginPath();
-        ctx.arc(nx, ny, n.r, 0, Math.PI * 2);
+        ctx.arc(sx, sy, 1.4 + depth * 1.35, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // 4. Outer Polygonal Geodesic Wireframe Mesh
+      const cageR = globeR * 1.1;
+      const projCage = cageVerts.map((v) => {
+        const r = rotateX(rotateY(v, yaw * 0.85), pitch);
+        return {
+          sx: cx + r[0] * cageR,
+          sy: cy - r[1] * cageR,
+          z: r[2],
+        };
+      });
+
+      ctx.lineWidth = 0.8;
+      for (const [i, j] of cageEdges) {
+        const a = projCage[i];
+        const b = projCage[j];
+        if (a.z < -0.25 && b.z < -0.25) continue;
+        // Fade out lines near the globe center so the play badge stays clean & uncluttered
+        const midX = (a.sx + b.sx) * 0.5;
+        const midY = (a.sy + b.sy) * 0.5;
+        const distFromCenter = Math.hypot(midX - cx, midY - cy);
+        const centerFade = Math.max(0.15, Math.min(1, (distFromCenter - 55) / 85));
+        const avgZ = (a.z + b.z) * 0.5;
+        const alpha = Math.max(0.04, Math.min(0.22, (avgZ + 0.4) * 0.16)) * centerFade;
+        ctx.strokeStyle = `rgba(96, 185, 255, ${alpha.toFixed(2)})`;
+        ctx.beginPath();
+        ctx.moveTo(a.sx, a.sy);
+        ctx.lineTo(b.sx, b.sy);
+        ctx.stroke();
+      }
+
+      // Glowing vertices on the wireframe cage
+      for (const v of projCage) {
+        if (v.z < -0.15) continue;
+        const alpha = Math.max(0.2, Math.min(0.9, (v.z + 0.3) * 0.65));
+        ctx.fillStyle = `rgba(147, 215, 255, ${alpha.toFixed(2)})`;
+        ctx.beginPath();
+        ctx.arc(v.sx, v.sy, 2.1, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // 5. Ambient floating dots
+      for (const d of ambientDots) {
+        if (!prefersReducedMotion) {
+          d.x += d.vx * dt * 4;
+          d.y += d.vy * dt * 4;
+          if (d.x < 0.35 || d.x > 1) d.vx *= -1;
+          if (d.y < 0 || d.y > 1) d.vy *= -1;
+        }
+        const tw = 0.6 + 0.4 * Math.sin(elapsedSec * 0.25 + d.phase);
+        ctx.fillStyle = `rgba(147, 197, 253, ${(d.alpha * tw).toFixed(2)})`;
+        ctx.beginPath();
+        ctx.arc(d.x * width, d.y * height, d.r, 0, Math.PI * 2);
         ctx.fill();
       }
 
@@ -160,8 +244,6 @@ export function HeroAutomationCanvas() {
     return () => {
       cancelAnimationFrame(rafId);
       ro.disconnect();
-      window.removeEventListener('mousemove', onMouseMove);
-      window.removeEventListener('mouseleave', onMouseLeave);
     };
   }, []);
 

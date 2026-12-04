@@ -100,11 +100,11 @@ export function HomePage() {
         <div className="container">
           
           <h1 className="hero-headline">
-            <Link to="/services/edi-services" className="underlined-link hero-underlined-word hero-line-primary">
+            <Link to="/services/edi-services" className="hero-underlined-word hero-line-primary">
               Automate the routine.
             </Link>
             <br />
-            <Link to="/services/ai-data-science" className="underlined-link underlined-link-dashed hero-underlined-word hero-line-accent">
+            <Link to="/services/ai-data-science" className="hero-underlined-word hero-line-accent">
               Accelerate with AI.
             </Link>
           </h1>
@@ -127,7 +127,7 @@ export function HomePage() {
                   d="M 70, 70 m -56, 0 a 56,56 0 1,1 112,0 a 56,56 0 1,1 -112,0"
                 />
               </defs>
-              <text fill="#002ca0" fontSize="10" fontWeight="600" letterSpacing="2.8">
+              <text fill="#edad4f" fontSize="10" fontWeight="600" letterSpacing="2.8">
                 <textPath href="#showreelCirclePath">
                   • LOGISTICS STUDIO • 14 YEARS OF JOURNEY •
                 </textPath>
@@ -180,7 +180,6 @@ export function HomePage() {
             <video
               className="showreel-video-player"
               src={`${import.meta.env.BASE_URL}Logistics_Studio_Showreel_SFX.mp4`}
-              poster={`${import.meta.env.BASE_URL}img/home/logistics-showreel.jpg`}
               controls
               autoPlay
               playsInline
