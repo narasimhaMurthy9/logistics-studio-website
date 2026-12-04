@@ -127,8 +127,8 @@ export function HeroAutomationCanvas() {
       const cx = isCompact ? width * 0.72 : width * 0.78;
       const cy = isCompact ? height * 0.6 : height * 0.54;
 
-      // Calm, visibly smooth 360-degree clockwise continuous rotation
-      const yaw = prefersReducedMotion ? -0.35 : -0.75 - elapsedSec * 0.022;
+      // Smooth, clearly visible 360-degree clockwise continuous rotation
+      const yaw = prefersReducedMotion ? -0.35 : -0.75 - elapsedSec * 0.09;
       const pitch = 0.24;
 
       // 1. Deep blue atmospheric aura behind the globe
