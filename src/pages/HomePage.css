@@ -324,7 +324,8 @@
   top: 0;
   width: 100%;
   background: var(--color-secondary);
-  transition: height 0.1s linear;
+  transition: height 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: height;
 }
 
 .pillars-connector-truck {
@@ -333,7 +334,8 @@
   width: 26px;
   height: 44px;
   transform: translate(-50%, -50%);
-  transition: top 0.1s linear;
+  transition: top 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: top;
   z-index: 6;
   background: #ffffff;
   border-radius: 8px;
@@ -393,7 +395,7 @@
   }
 }
 
-/* Our Partners Marquee Section */
+/* Our Partners Convoy Marquee Section (Truck Pulling Partner Trailers) */
 .partners-section {
   padding: 56px 0 40px;
   background: #ffffff;
@@ -406,34 +408,6 @@
   align-items: center;
   text-align: center;
   margin-bottom: 36px;
-}
-
-.partners-eyebrow {
-  display: inline-flex;
-  align-items: flex-end;
-  gap: 8px;
-  margin-bottom: 10px;
-}
-
-.partners-bars {
-  display: inline-flex;
-  align-items: flex-end;
-  gap: 4px;
-  height: 24px;
-}
-
-.partners-bar {
-  width: 5px;
-  border-radius: 3px 3px 0 0;
-  background: var(--color-secondary);
-}
-
-.partners-eyebrow-text {
-  font-size: 13px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--color-secondary);
 }
 
 .partners-marquee-wrap {
@@ -542,6 +516,114 @@
   font-weight: 400;
   margin: 0 0 32px;
   max-width: 640px;
+}
+
+/* What We Do 2-Column Feature Cards */
+.what-we-do-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+@media (min-width: 768px) {
+  .what-we-do-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.what-we-do-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 28px 26px;
+  background: #ffffff;
+  border: 1px solid #e4ebf5;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(8, 28, 84, 0.05);
+  transition: transform 0.28s var(--transition-ease), box-shadow 0.28s var(--transition-ease), border-color 0.28s ease;
+}
+
+.what-we-do-card:hover {
+  transform: translateY(-4px);
+  border-color: #cbd8ee;
+  box-shadow: 0 18px 40px rgba(8, 28, 84, 0.1);
+}
+
+.what-we-do-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  margin-bottom: 22px;
+}
+
+.what-we-do-icon.is-orange {
+  background: var(--color-secondary);
+}
+
+.what-we-do-icon.is-blue {
+  background: var(--color-tertiary);
+}
+
+.what-we-do-card-title {
+  font-size: 20px;
+  line-height: 1.3;
+  font-weight: 600;
+  color: var(--color-ink);
+  margin: 0 0 10px;
+}
+
+.what-we-do-card-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-muted);
+  margin: 0;
+}
+
+.what-we-do-divider {
+  height: 1px;
+  background: #e9eff8;
+  margin: 22px 0 18px;
+}
+
+.what-we-do-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 24px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.what-we-do-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.what-we-do-list li svg {
+  color: var(--color-secondary);
+  flex-shrink: 0;
+}
+
+.what-we-do-arrow {
+  position: absolute;
+  right: 22px;
+  bottom: 22px;
+  color: #94a3b8;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.what-we-do-card:hover .what-we-do-arrow {
+  color: var(--color-brand);
+  transform: translate(2px, -2px);
 }
 
 /* 2-Column Service Items inside Right 60% Column with Hover-Reveal Images */
@@ -754,8 +836,10 @@
   width: 100%;
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  border-radius: var(--radius-sm);
-  background: var(--color-soft);
+  border-radius: 14px;
+  border: 1px solid #dbe4f2;
+  background: #ffffff;
+  box-shadow: 0 14px 34px rgba(8, 28, 84, 0.1);
 }
 
 .case-mobile-img img {
@@ -780,9 +864,13 @@
     position: sticky;
     top: 140px;
     height: 520px;
-    border-radius: 4px;
+    border-radius: 20px;
+    border: 1px solid #dbe4f2;
     overflow: hidden;
-    background: var(--color-soft);
+    background: #ffffff;
+    box-shadow:
+      0 24px 60px rgba(8, 28, 84, 0.12),
+      0 8px 20px rgba(8, 28, 84, 0.06);
   }
 }
 

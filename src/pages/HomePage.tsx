@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, Play, Plus, Minus, Star, X } from 'lucide-react';
+import { ArrowUpRight, Check, FileText, Play, Plus, Minus, Star, Truck, X } from 'lucide-react';
 import {
   CASE_STUDIES,
   FAQ_ITEMS,
@@ -192,15 +192,6 @@ export function HomePage() {
       <section className="partners-section" aria-label="Our Partners">
         <div className="container">
           <div className="partners-header">
-            {/* <div className="partners-eyebrow">
-              <span className="partners-bars" aria-hidden="true">
-                <span className="partners-bar" style={{ height: 10 }} />
-                <span className="partners-bar" style={{ height: 16 }} />
-                <span className="partners-bar" style={{ height: 12 }} />
-                <span className="partners-bar" style={{ height: 22 }} />
-              </span>
-              <span className="partners-eyebrow-text">Trusted Network</span>
-            </div> */}
             <h2 className="h2">
               Our <span style={{ color: 'var(--color-secondary)' }}> Trusted Clients</span>
             </h2>
@@ -237,25 +228,59 @@ export function HomePage() {
               <h2 className="h2">What We Do</h2>
             </div>
             <div>
-              <p className="services-intro">
-                For 14 years, LogisticsStudio has built technology for one industry only — logistics. We work with 3PLs, freight forwarders, warehouse operators and last mile carriers.
-              </p>
-              <p className="services-intro">
-                Our 400-engineer team knows the code and also knows how a load tender, an ASN or a freight invoice moves through a business.
-              </p>
+              <div className="what-we-do-cards">
+                <Link to="/about" className="what-we-do-card">
+                  <div className="what-we-do-icon is-orange">
+                    <Truck size={22} />
+                  </div>
+                  <h3 className="what-we-do-card-title">14 Years in Logistics Only</h3>
+                  <p className="what-we-do-card-desc">
+                    For 14 years, LogisticsStudio has built technology for one industry only — logistics.
+                  </p>
+                  <div className="what-we-do-divider" />
+                  <ul className="what-we-do-list">
+                    <li><Check size={15} /><span>3PLs &amp; freight forwarders</span></li>
+                    <li><Check size={15} /><span>Warehouse operators</span></li>
+                    <li><Check size={15} /><span>Last mile carriers</span></li>
+                    <li><Check size={15} /><span>Live operations continuity</span></li>
+                  </ul>
+                  <span className="what-we-do-arrow" aria-hidden="true">
+                    <ArrowUpRight size={18} />
+                  </span>
+                </Link>
+
+                <Link to="/services" className="what-we-do-card">
+                  <div className="what-we-do-icon is-blue">
+                    <FileText size={22} />
+                  </div>
+                  <h3 className="what-we-do-card-title">400+ Domain Engineers</h3>
+                  <p className="what-we-do-card-desc">
+                    Our 400-engineer team knows the code and how freight moves through a business.
+                  </p>
+                  <div className="what-we-do-divider" />
+                  <ul className="what-we-do-list">
+                    <li><Check size={15} /><span>Load tender workflows</span></li>
+                    <li><Check size={15} /><span>ASN &amp; shipment tracking</span></li>
+                    <li><Check size={15} /><span>Freight invoice automation</span></li>
+                    <li><Check size={15} /><span>Custom engineering &amp; EDI</span></li>
+                  </ul>
+                  <span className="what-we-do-arrow" aria-hidden="true">
+                    <ArrowUpRight size={18} />
+                  </span>
+                </Link>
+              </div>
+
               <p className="text-muted" style={{ marginBottom: 32, maxWidth: 640 }}>
                 Across six core service lines—EDI Services, Strategy & Development, Dedicated Teams, AI & Data Science, Legacy Migration & Modernization, and Supply Chain Sustainability—we keep live operations running while building what comes next.
               </p>
-              <Link to="/about" className="ronas-btn">
-                <span>View More</span>
-              </Link>
+              
             </div>
           </div>
         </div>
       </section>
 
       {/* 3. YOU MAY NEED OUR SERVICES IF YOU WANT TO */}
-      <section className="section-wrapper" style={{ paddingTop: 20 }}>
+      <section className="section-wrapper" style={{ paddingTop: 0 }}>
         <div
           ref={goalsReveal.ref}
           className={`container reveal ${goalsReveal.visible ? 'is-visible' : ''}`}
