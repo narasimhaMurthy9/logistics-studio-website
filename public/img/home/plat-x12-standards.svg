@@ -1,34 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
   <rect width="800" height="500" rx="16" fill="#051136"/>
-  <text x="64" y="82" fill="#edad4f" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">CERTIFIED EDI PLATFORMS &amp; X12 STANDARDS</text>
+  <text x="64" y="82" fill="#edad4f" font-family="Poppins,system-ui,sans-serif" font-size="12" font-weight="700">CERTIFIED EDI PLATFORMS &amp; X12 STANDARDS</text>
   <!-- 4 Platform Pills -->
   <rect x="64" y="106" width="156" height="60" rx="10" fill="#0f2b75" stroke="#1368f6"/>
-  <text x="142" y="141" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">BizTalk Server</text>
+  <text x="142" y="141" text-anchor="middle" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="14" font-weight="700">BizTalk Server</text>
   <rect x="236" y="106" width="156" height="60" rx="10" fill="#0f2b75" stroke="#1368f6"/>
-  <text x="314" y="141" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Cleo</text>
+  <text x="314" y="141" text-anchor="middle" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="14" font-weight="700">Cleo</text>
   <rect x="408" y="106" width="156" height="60" rx="10" fill="#0f2b75" stroke="#1368f6"/>
-  <text x="486" y="141" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">IBM Sterling</text>
+  <text x="486" y="141" text-anchor="middle" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="14" font-weight="700">IBM Sterling</text>
   <rect x="580" y="106" width="156" height="60" rx="10" fill="#0f2b75" stroke="#1368f6"/>
-  <text x="658" y="141" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">CData</text>
+  <text x="658" y="141" text-anchor="middle" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="14" font-weight="700">CData</text>
 
   <!-- 4 X12 Standard Cards -->
   <rect x="64" y="200" width="328" height="112" rx="12" fill="#0c2466" stroke="rgba(255,255,255,0.12)"/>
-  <text x="88" y="234" fill="#f2652f" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">TRUCKLOAD &amp; LTL</text>
-  <text x="88" y="264" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700">204 • 990 • 214 • 210</text>
-  <text x="88" y="290" fill="#cbd5e1" font-family="Inter,system-ui,sans-serif" font-size="12">Load Tenders, Status &amp; Freight Invoices</text>
+  <text x="88" y="234" fill="#f2652f" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="700">TRUCKLOAD &amp; LTL</text>
+  <text x="88" y="264" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="22" font-weight="700">204 • 990 • 214 • 210</text>
+  <text x="88" y="290" fill="#cbd5e1" font-family="Poppins,system-ui,sans-serif" font-size="12">Load Tenders, Status &amp; Freight Invoices</text>
 
   <rect x="408" y="200" width="328" height="112" rx="12" fill="#0c2466" stroke="rgba(255,255,255,0.12)"/>
-  <text x="432" y="234" fill="#93c5fd" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">OCEAN &amp; INTERMODAL</text>
-  <text x="432" y="264" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700">300 • 304 • 310 • 315 • 322</text>
-  <text x="432" y="290" fill="#cbd5e1" font-family="Inter,system-ui,sans-serif" font-size="12">Bookings, Container &amp; Terminal Events</text>
+  <text x="432" y="234" fill="#93c5fd" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="700">OCEAN &amp; INTERMODAL</text>
+  <text x="432" y="264" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="22" font-weight="700">300 • 304 • 310 • 315 • 322</text>
+  <text x="432" y="290" fill="#cbd5e1" font-family="Poppins,system-ui,sans-serif" font-size="12">Bookings, Container &amp; Terminal Events</text>
 
   <rect x="64" y="332" width="328" height="112" rx="12" fill="#0c2466" stroke="rgba(255,255,255,0.12)"/>
-  <text x="88" y="366" fill="#4ade80" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">WAREHOUSING (3PL / WMS)</text>
-  <text x="88" y="396" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700">940 • 945 • 944 • 846</text>
-  <text x="88" y="422" fill="#cbd5e1" font-family="Inter,system-ui,sans-serif" font-size="12">Shipping Orders, Receipts &amp; Inventory</text>
+  <text x="88" y="366" fill="#4ade80" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="700">WAREHOUSING (3PL / WMS)</text>
+  <text x="88" y="396" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="22" font-weight="700">940 • 945 • 944 • 846</text>
+  <text x="88" y="422" fill="#cbd5e1" font-family="Poppins,system-ui,sans-serif" font-size="12">Shipping Orders, Receipts &amp; Inventory</text>
 
   <rect x="408" y="332" width="328" height="112" rx="12" fill="#0c2466" stroke="rgba(255,255,255,0.12)"/>
-  <text x="432" y="366" fill="#edad4f" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">RETAIL &amp; ACKNOWLEDGMENTS</text>
-  <text x="432" y="396" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700">850 • 856 • 810 • 997/999</text>
-  <text x="432" y="422" fill="#cbd5e1" font-family="Inter,system-ui,sans-serif" font-size="12">Purchase Orders, ASNs &amp; Compliance</text>
+  <text x="432" y="366" fill="#edad4f" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="700">RETAIL &amp; ACKNOWLEDGMENTS</text>
+  <text x="432" y="396" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="22" font-weight="700">850 • 856 • 810 • 997/999</text>
+  <text x="432" y="422" fill="#cbd5e1" font-family="Poppins,system-ui,sans-serif" font-size="12">Purchase Orders, ASNs &amp; Compliance</text>
 </svg>

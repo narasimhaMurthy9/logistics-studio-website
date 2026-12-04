@@ -1,36 +1,5 @@
-@font-face {
-  font-family: 'Zona Pro';
-  src: url('/fonts/ZonaPro_Regular.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Zona Pro';
-  src: url('/fonts/ZonaPro_SemiBold.woff2') format('woff2');
-  font-weight: 500 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Zona Pro';
-  src: url('/fonts/ZonaPro_Bold.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Zona Pro';
-  src: url('/fonts/ZonaPro_ExtraBold.woff2') format('woff2');
-  font-weight: 800;
-  font-style: normal;
-  font-display: swap;
-}
-
 :root {
+  --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --color-surface: #ffffff;
   --color-soft: #f4f7fc;
   --color-soft-warm: #fff5f0;
@@ -84,11 +53,16 @@ html {
 
 body {
   margin: 0;
-  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--font-sans);
+  font-weight: 400;
   background-color: var(--color-surface);
   color: var(--color-ink);
   line-height: 1.6;
   overflow-x: clip;
+}
+
+strong, b {
+  font-weight: 700;
 }
 
 img,

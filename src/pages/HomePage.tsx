@@ -11,6 +11,7 @@ import {
   TESTIMONIALS,
 } from '../data/siteData';
 import { useReveal } from '../hooks/useReveal';
+import { HeroAutomationCanvas } from '../components/HeroAutomationCanvas';
 import './HomePage.css';
 
 const PARTNER_LOGOS = [
@@ -95,6 +96,7 @@ export function HomePage() {
     <div>
       {/* 1. HERO + SHOWREEL */}
       <section className="home-hero">
+        <HeroAutomationCanvas />
         <div className="container">
           
           <h1 className="hero-headline">
@@ -125,7 +127,7 @@ export function HomePage() {
                   d="M 70, 70 m -56, 0 a 56,56 0 1,1 112,0 a 56,56 0 1,1 -112,0"
                 />
               </defs>
-              <text fill="#edad4f" fontSize="10" fontWeight="600" letterSpacing="2.8">
+              <text fill="#002ca0" fontSize="10" fontWeight="600" letterSpacing="2.8">
                 <textPath href="#showreelCirclePath">
                   • LOGISTICS STUDIO • 14 YEARS OF JOURNEY •
                 </textPath>

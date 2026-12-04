@@ -4,19 +4,19 @@
   <circle cx="160" cy="400" r="140" fill="#f2652f" opacity="0.12"/>
   <!-- Chat & Voice Window -->
   <rect x="70" y="64" width="330" height="372" rx="16" fill="#0b205c" stroke="rgba(255,255,255,0.14)"/>
-  <text x="96" y="102" fill="#93c5fd" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">CHAT BOT &amp; VOICE AGENT</text>
+  <text x="96" y="102" fill="#93c5fd" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="700">CHAT BOT &amp; VOICE AGENT</text>
   <!-- User bubble -->
   <rect x="134" y="124" width="240" height="52" rx="12" fill="#1368f6"/>
-  <text x="152" y="147" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500">"Where is Load #4821 and what's</text>
-  <text x="152" y="164" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500">our detention cost this week?"</text>
+  <text x="152" y="147" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="12" font-weight="500">"Where is Load #4821 and what's</text>
+  <text x="152" y="164" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="12" font-weight="500">our detention cost this week?"</text>
   <!-- Agent bubble -->
   <rect x="96" y="194" width="256" height="84" rx="12" fill="#06143a" stroke="rgba(255,255,255,0.12)"/>
-  <text x="114" y="219" fill="#4ade80" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">LIVE TMS + EDI 214 ANSWER</text>
-  <text x="114" y="241" fill="#e2e8f0" font-family="Inter,system-ui,sans-serif" font-size="12">In transit • ETA 14:30 CST</text>
-  <text x="114" y="261" fill="#edad4f" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">Detention: $1,240 (-18% WoW)</text>
+  <text x="114" y="219" fill="#4ade80" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="700">LIVE TMS + EDI 214 ANSWER</text>
+  <text x="114" y="241" fill="#e2e8f0" font-family="Poppins,system-ui,sans-serif" font-size="12">In transit • ETA 14:30 CST</text>
+  <text x="114" y="261" fill="#edad4f" font-family="Poppins,system-ui,sans-serif" font-size="12" font-weight="600">Detention: $1,240 (-18% WoW)</text>
   <!-- Voice Waveform -->
   <rect x="96" y="302" width="278" height="106" rx="12" fill="#081848" stroke="rgba(242,101,47,0.4)"/>
-  <text x="116" y="328" fill="#f2652f" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">ACTIVE CARRIER CHECK-CALL</text>
+  <text x="116" y="328" fill="#f2652f" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="700">ACTIVE CARRIER CHECK-CALL</text>
   <g fill="#f2652f">
     <rect x="122" y="358" width="6" height="22" rx="3"/><rect x="136" y="346" width="6" height="46" rx="3"/>
     <rect x="150" y="352" width="6" height="34" rx="3"/><rect x="164" y="338" width="6" height="62" rx="3"/>
@@ -25,12 +25,12 @@
     <rect x="234" y="354" width="6" height="30" rx="3"/><rect x="248" y="340" width="6" height="58" rx="3"/>
     <rect x="262" y="352" width="6" height="34" rx="3"/><rect x="276" y="360" width="6" height="18" rx="3"/>
   </g>
-  <text x="304" y="374" fill="#cbd5e1" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">00:42</text>
+  <text x="304" y="374" fill="#cbd5e1" font-family="Poppins,system-ui,sans-serif" font-size="12" font-weight="600">00:42</text>
 
   <!-- Right: Analytics on the Fly -->
   <rect x="424" y="64" width="306" height="372" rx="16" fill="#ffffff"/>
-  <text x="450" y="102" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">ANALYTICS ON THE FLY</text>
-  <text x="450" y="128" fill="#64748b" font-family="Inter,system-ui,sans-serif" font-size="12">Instant lane &amp; carrier KPIs</text>
+  <text x="450" y="102" fill="#081c54" font-family="Poppins,system-ui,sans-serif" font-size="13" font-weight="700">ANALYTICS ON THE FLY</text>
+  <text x="450" y="128" fill="#64748b" font-family="Poppins,system-ui,sans-serif" font-size="12">Instant lane &amp; carrier KPIs</text>
   <!-- Bar chart -->
   <rect x="450" y="156" width="254" height="160" rx="12" fill="#f4f7fb"/>
   <rect x="474" y="236" width="26" height="58" rx="4" fill="#93c5fd"/>
@@ -40,9 +40,9 @@
   <rect x="634" y="194" width="26" height="100" rx="4" fill="#f2652f"/>
   <!-- KPI Pill -->
   <rect x="450" y="336" width="120" height="72" rx="10" fill="#eef2ff"/>
-  <text x="466" y="364" fill="#1368f6" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">ON-TIME</text>
-  <text x="466" y="392" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700">98.6%</text>
+  <text x="466" y="364" fill="#1368f6" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="700">ON-TIME</text>
+  <text x="466" y="392" fill="#081c54" font-family="Poppins,system-ui,sans-serif" font-size="22" font-weight="700">98.6%</text>
   <rect x="584" y="336" width="120" height="72" rx="10" fill="#fff7ed"/>
-  <text x="600" y="364" fill="#f2652f" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">RESPONSE</text>
-  <text x="600" y="392" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700">1.2s</text>
+  <text x="600" y="364" fill="#f2652f" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="700">RESPONSE</text>
+  <text x="600" y="392" fill="#081c54" font-family="Poppins,system-ui,sans-serif" font-size="22" font-weight="700">1.2s</text>
 </svg>

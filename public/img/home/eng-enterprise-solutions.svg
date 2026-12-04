@@ -3,42 +3,42 @@
   <rect x="52" y="48" width="696" height="404" rx="14" fill="#ffffff"/>
   <!-- Top App Bar -->
   <rect x="52" y="48" width="696" height="52" rx="14" fill="#f1f5f9"/>
-  <text x="84" y="79" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">ENTERPRISE TMS &amp; API SUITE</text>
+  <text x="84" y="79" fill="#081c54" font-family="Poppins,system-ui,sans-serif" font-size="14" font-weight="700">ENTERPRISE TMS &amp; API SUITE</text>
   <rect x="580" y="62" width="140" height="24" rx="12" fill="#1368f6"/>
-  <text x="650" y="78" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600">REST / GRAPHQL API</text>
+  <text x="650" y="78" text-anchor="middle" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="600">REST / GRAPHQL API</text>
 
   <!-- 3 Module Columns -->
   <rect x="80" y="124" width="200" height="296" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
-  <text x="100" y="156" fill="#1368f6" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">TMS CORE</text>
-  <text x="100" y="180" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="700">Order &amp; Load</text>
+  <text x="100" y="156" fill="#1368f6" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="700">TMS CORE</text>
+  <text x="100" y="180" fill="#081c54" font-family="Poppins,system-ui,sans-serif" font-size="16" font-weight="700">Order &amp; Load</text>
   <rect x="100" y="204" width="160" height="44" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
-  <text x="114" y="230" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">Rate Engine</text>
+  <text x="114" y="230" fill="#081c54" font-family="Poppins,system-ui,sans-serif" font-size="12" font-weight="600">Rate Engine</text>
   <rect x="100" y="262" width="160" height="44" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
-  <text x="114" y="288" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">Carrier Portal</text>
+  <text x="114" y="288" fill="#081c54" font-family="Poppins,system-ui,sans-serif" font-size="12" font-weight="600">Carrier Portal</text>
   <rect x="100" y="320" width="160" height="44" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
-  <text x="114" y="346" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">Settlements</text>
+  <text x="114" y="346" fill="#081c54" font-family="Poppins,system-ui,sans-serif" font-size="12" font-weight="600">Settlements</text>
 
   <rect x="300" y="124" width="200" height="296" rx="12" fill="#081c54"/>
-  <text x="320" y="156" fill="#edad4f" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">API GATEWAY</text>
-  <text x="320" y="180" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="700">Microservices</text>
+  <text x="320" y="156" fill="#edad4f" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="700">API GATEWAY</text>
+  <text x="320" y="180" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="16" font-weight="700">Microservices</text>
   <rect x="320" y="208" width="160" height="52" rx="8" fill="#102d7a"/>
-  <text x="334" y="230" fill="#93c5fd" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700">POST /v2/loads</text>
-  <text x="334" y="248" fill="#4ade80" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">200 OK • 42ms</text>
+  <text x="334" y="230" fill="#93c5fd" font-family="Poppins,system-ui,sans-serif" font-size="10" font-weight="700">POST /v2/loads</text>
+  <text x="334" y="248" fill="#4ade80" font-family="Poppins,system-ui,sans-serif" font-size="12" font-weight="600">200 OK • 42ms</text>
   <rect x="320" y="274" width="160" height="52" rx="8" fill="#102d7a"/>
-  <text x="334" y="296" fill="#93c5fd" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700">GET /v2/tracking</text>
-  <text x="334" y="314" fill="#4ade80" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">99.99% Uptime</text>
+  <text x="334" y="296" fill="#93c5fd" font-family="Poppins,system-ui,sans-serif" font-size="10" font-weight="700">GET /v2/tracking</text>
+  <text x="334" y="314" fill="#4ade80" font-family="Poppins,system-ui,sans-serif" font-size="12" font-weight="600">99.99% Uptime</text>
   <rect x="320" y="340" width="160" height="52" rx="8" fill="#1368f6"/>
-  <text x="400" y="370" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">Java • Spring • React</text>
+  <text x="400" y="370" text-anchor="middle" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="12" font-weight="700">Java • Spring • React</text>
 
   <rect x="520" y="124" width="200" height="296" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
-  <text x="540" y="156" fill="#f2652f" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">WORKFLOWS</text>
-  <text x="540" y="180" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="700">3PL &amp; Broker</text>
+  <text x="540" y="156" fill="#f2652f" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="700">WORKFLOWS</text>
+  <text x="540" y="180" fill="#081c54" font-family="Poppins,system-ui,sans-serif" font-size="16" font-weight="700">3PL &amp; Broker</text>
   <rect x="540" y="204" width="160" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
-  <text x="554" y="228" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">Customer Portal</text>
-  <text x="554" y="246" fill="#64748b" font-family="Inter,system-ui,sans-serif" font-size="11">Self-serve quotes</text>
+  <text x="554" y="228" fill="#081c54" font-family="Poppins,system-ui,sans-serif" font-size="12" font-weight="700">Customer Portal</text>
+  <text x="554" y="246" fill="#64748b" font-family="Poppins,system-ui,sans-serif" font-size="11">Self-serve quotes</text>
   <rect x="540" y="276" width="160" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
-  <text x="554" y="300" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">Docs &amp; Billing</text>
-  <text x="554" y="318" fill="#64748b" font-family="Inter,system-ui,sans-serif" font-size="11">Automated packets</text>
+  <text x="554" y="300" fill="#081c54" font-family="Poppins,system-ui,sans-serif" font-size="12" font-weight="700">Docs &amp; Billing</text>
+  <text x="554" y="318" fill="#64748b" font-family="Poppins,system-ui,sans-serif" font-size="11">Automated packets</text>
   <rect x="540" y="348" width="160" height="44" rx="8" fill="#fff7ed" stroke="#fed7aa"/>
-  <text x="620" y="374" text-anchor="middle" fill="#f2652f" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">Built for Scale</text>
+  <text x="620" y="374" text-anchor="middle" fill="#f2652f" font-family="Poppins,system-ui,sans-serif" font-size="12" font-weight="700">Built for Scale</text>
 </svg>

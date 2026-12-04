@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
-import { CheckCircle2, Mail, MapPin, Phone } from 'lucide-react';
+import { CheckCircle2, Mail, Phone } from 'lucide-react';
 import './SubPages.css';
 
 const SERVICES_OPTS = ['EDI Services', 'Trading Partner Onboarding', 'Strategy & Development', 'Dedicated Teams', 'AI & Data Science', 'Legacy Migration'];
@@ -150,12 +150,9 @@ export function ContactPage() {
                 <a href="mailto:hello@logisticsstudio.com" style={{ fontWeight: 600 }}>hello@logisticsstudio.com</a>
               </div>
             </div>
-            <div style={{ display: 'flex', gap: 12, alignItems: 'flex-start' }}>
-              <MapPin size={20} color="var(--color-brand)" style={{ marginTop: 2 }} />
-              <div>
-                <div className="body-small text-muted">Focus</div>
-                <div style={{ fontWeight: 500 }}>14 Years in Logistics • 400+ Engineers</div>
-              </div>
+            <div>
+              <div className="body-small text-muted">Focus</div>
+              <div style={{ fontWeight: 500 }}>14 Years in Logistics • 400+ Engineers</div>
             </div>
           </aside>
         </div>

@@ -20,9 +20,9 @@
   <circle cx="94" cy="80" r="6" fill="#f2652f"/>
   <circle cx="114" cy="80" r="6" fill="#edad4f"/>
   <circle cx="134" cy="80" r="6" fill="#22c55e"/>
-  <text x="164" y="85" fill="#cbd5e1" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600">FREIGHT OPERATIONS AGENT • LIVE DISPATCH</text>
+  <text x="164" y="85" fill="#cbd5e1" font-family="Poppins,system-ui,sans-serif" font-size="14" font-weight="600">FREIGHT OPERATIONS AGENT • LIVE DISPATCH</text>
   <rect x="590" y="68" width="124" height="24" rx="12" fill="rgba(19,104,246,0.28)" stroke="#1368f6"/>
-  <text x="652" y="84" text-anchor="middle" fill="#93c5fd" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600">AUTO-MATCHED</text>
+  <text x="652" y="84" text-anchor="middle" fill="#93c5fd" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="600">AUTO-MATCHED</text>
 
   <!-- Route Map Panel -->
   <rect x="92" y="128" width="380" height="284" rx="12" fill="#06143a" stroke="rgba(255,255,255,0.1)"/>
@@ -32,23 +32,23 @@
   <circle cx="338" cy="232" r="12" fill="#f2652f" stroke="#fff" stroke-width="2.5"/>
   <circle cx="424" cy="184" r="10" fill="#22c55e" stroke="#fff" stroke-width="2.5"/>
   <rect x="114" y="354" width="84" height="24" rx="6" fill="#0f2b75"/>
-  <text x="156" y="370" text-anchor="middle" fill="#e2e8f0" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600">CHI • 204</text>
+  <text x="156" y="370" text-anchor="middle" fill="#e2e8f0" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="600">CHI • 204</text>
   <rect x="374" y="146" width="82" height="24" rx="6" fill="#0f2b75"/>
-  <text x="415" y="162" text-anchor="middle" fill="#e2e8f0" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600">DAL • 214</text>
+  <text x="415" y="162" text-anchor="middle" fill="#e2e8f0" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="600">DAL • 214</text>
 
   <!-- Right Agent Cards -->
   <rect x="494" y="128" width="214" height="84" rx="10" fill="#102d7a" stroke="rgba(255,255,255,0.12)"/>
-  <text x="514" y="156" fill="#93c5fd" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600">EMAIL-TO-ORDER</text>
-  <text x="514" y="180" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">142 Tenders</text>
-  <text x="514" y="198" fill="#4ade80" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600">99.4% Parsed Automatically</text>
+  <text x="514" y="156" fill="#93c5fd" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="600">EMAIL-TO-ORDER</text>
+  <text x="514" y="180" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="18" font-weight="700">142 Tenders</text>
+  <text x="514" y="198" fill="#4ade80" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="600">99.4% Parsed Automatically</text>
 
   <rect x="494" y="228" width="214" height="84" rx="10" fill="#102d7a" stroke="rgba(255,255,255,0.12)"/>
-  <text x="514" y="256" fill="#edad4f" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600">INTELLIGENT PRICING</text>
-  <text x="514" y="280" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">$2.48 / mi</text>
-  <text x="514" y="298" fill="#cbd5e1" font-family="Inter,system-ui,sans-serif" font-size="11">Spot &amp; Contract Margin +14%</text>
+  <text x="514" y="256" fill="#edad4f" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="600">INTELLIGENT PRICING</text>
+  <text x="514" y="280" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="18" font-weight="700">$2.48 / mi</text>
+  <text x="514" y="298" fill="#cbd5e1" font-family="Poppins,system-ui,sans-serif" font-size="11">Spot &amp; Contract Margin +14%</text>
 
   <rect x="494" y="328" width="214" height="84" rx="10" fill="#102d7a" stroke="rgba(255,255,255,0.12)"/>
-  <text x="514" y="356" fill="#f2652f" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600">EXCEPTION TRACKING</text>
-  <text x="514" y="380" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">0 Missed ETAs</text>
-  <text x="514" y="398" fill="#cbd5e1" font-family="Inter,system-ui,sans-serif" font-size="11">Real-time 214 &amp; ELD Sync</text>
+  <text x="514" y="356" fill="#f2652f" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="600">EXCEPTION TRACKING</text>
+  <text x="514" y="380" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="18" font-weight="700">0 Missed ETAs</text>
+  <text x="514" y="398" fill="#cbd5e1" font-family="Poppins,system-ui,sans-serif" font-size="11">Real-time 214 &amp; ELD Sync</text>
 </svg>

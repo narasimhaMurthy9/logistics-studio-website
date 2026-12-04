@@ -4,19 +4,19 @@
   <!-- Left Document Card: BOL / POD -->
   <rect x="88" y="84" width="284" height="332" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
   <rect x="112" y="110" width="110" height="24" rx="6" fill="#081c54"/>
-  <text x="167" y="126" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">BOL / POD SCAN</text>
+  <text x="167" y="126" text-anchor="middle" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="700">BOL / POD SCAN</text>
   <rect x="112" y="152" width="236" height="12" rx="4" fill="#cbd5e1"/>
   <rect x="112" y="176" width="180" height="10" rx="4" fill="#e2e8f0"/>
   <!-- Highlighted OCR Extraction boxes -->
   <rect x="112" y="210" width="236" height="44" rx="8" fill="rgba(19,104,246,0.08)" stroke="#1368f6" stroke-width="1.5"/>
-  <text x="126" y="229" fill="#1368f6" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700">PRO / BOL #</text>
-  <text x="126" y="245" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">BOL-894210 • 42,100 lbs</text>
+  <text x="126" y="229" fill="#1368f6" font-family="Poppins,system-ui,sans-serif" font-size="10" font-weight="700">PRO / BOL #</text>
+  <text x="126" y="245" fill="#081c54" font-family="Poppins,system-ui,sans-serif" font-size="13" font-weight="700">BOL-894210 • 42,100 lbs</text>
   <rect x="112" y="268" width="236" height="44" rx="8" fill="rgba(242,101,47,0.08)" stroke="#f2652f" stroke-width="1.5"/>
-  <text x="126" y="287" fill="#f2652f" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700">FREIGHT AMOUNT (210)</text>
-  <text x="126" y="303" fill="#081c54" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">$3,480.00 • Accessorials OK</text>
+  <text x="126" y="287" fill="#f2652f" font-family="Poppins,system-ui,sans-serif" font-size="10" font-weight="700">FREIGHT AMOUNT (210)</text>
+  <text x="126" y="303" fill="#081c54" font-family="Poppins,system-ui,sans-serif" font-size="13" font-weight="700">$3,480.00 • Accessorials OK</text>
   <rect x="112" y="330" width="140" height="62" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
   <path d="M132 368 Q154 342 178 364 T224 358" stroke="#081c54" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-  <text x="124" y="384" fill="#64748b" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="600">Signed POD Verified</text>
+  <text x="124" y="384" fill="#64748b" font-family="Poppins,system-ui,sans-serif" font-size="10" font-weight="600">Signed POD Verified</text>
 
   <!-- Arrow Pipeline -->
   <path d="M388 250 H442" stroke="#1368f6" stroke-width="3" stroke-dasharray="5 4"/>
@@ -25,16 +25,16 @@
 
   <!-- Right Card: Automated Invoice Audit -->
   <rect x="458" y="84" width="254" height="332" rx="12" fill="#081c54"/>
-  <text x="482" y="120" fill="#edad4f" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">FINANCE &amp; BACK OFFICE</text>
-  <text x="482" y="148" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="700">Zero Re-Keying</text>
+  <text x="482" y="120" fill="#edad4f" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="700">FINANCE &amp; BACK OFFICE</text>
+  <text x="482" y="148" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="20" font-weight="700">Zero Re-Keying</text>
   <rect x="482" y="176" width="206" height="62" rx="10" fill="#0f2b75"/>
-  <text x="498" y="201" fill="#93c5fd" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600">3-Way Rate Match</text>
-  <text x="498" y="223" fill="#4ade80" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Tender = BOL = Invoice ✓</text>
+  <text x="498" y="201" fill="#93c5fd" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="600">3-Way Rate Match</text>
+  <text x="498" y="223" fill="#4ade80" font-family="Poppins,system-ui,sans-serif" font-size="14" font-weight="700">Tender = BOL = Invoice ✓</text>
 
   <rect x="482" y="252" width="206" height="62" rx="10" fill="#0f2b75"/>
-  <text x="498" y="277" fill="#93c5fd" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600">EDI 210 / ERP Sync</text>
-  <text x="498" y="299" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Auto-Posted to Ledger</text>
+  <text x="498" y="277" fill="#93c5fd" font-family="Poppins,system-ui,sans-serif" font-size="11" font-weight="600">EDI 210 / ERP Sync</text>
+  <text x="498" y="299" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="14" font-weight="700">Auto-Posted to Ledger</text>
 
   <rect x="482" y="328" width="206" height="62" rx="10" fill="#1368f6"/>
-  <text x="585" y="364" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Approved • 1.4s Cycle</text>
+  <text x="585" y="364" text-anchor="middle" fill="#ffffff" font-family="Poppins,system-ui,sans-serif" font-size="13" font-weight="700">Approved • 1.4s Cycle</text>
 </svg>
