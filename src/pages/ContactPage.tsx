@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
-import { CheckCircle2, Mail, Phone } from 'lucide-react';
+import { CheckCircle2, Mail, MapPin, Phone } from 'lucide-react';
 import './SubPages.css';
 
 const SERVICES_OPTS = ['EDI Services', 'Trading Partner Onboarding', 'Strategy & Development', 'Dedicated Teams', 'AI & Data Science', 'Legacy Migration'];
@@ -140,16 +140,17 @@ export function ContactPage() {
               <Phone size={20} color="var(--color-brand)" />
               <div>
                 <div className="body-small text-muted">Call us</div>
-                <a href="tel:+37253999974" style={{ fontWeight: 600 }}>+372 5399 9974</a>
+                <a href="tel:+12162937917" style={{ fontWeight: 600 }}>+1(216) 293 7917</a>
               </div>
             </div>
             <div style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
               <Mail size={20} color="var(--color-brand)" />
               <div>
                 <div className="body-small text-muted">Email us</div>
-                <a href="mailto:hello@logisticsstudio.com" style={{ fontWeight: 600 }}>hello@logisticsstudio.com</a>
+                <a href="mailto:info@logisticsstudio.com" style={{ fontWeight: 600 }}>info@logisticsstudio.com</a>
               </div>
             </div>
+            
             <div>
               <div className="body-small text-muted">Focus</div>
               <div style={{ fontWeight: 500 }}>14 Years in Logistics • 400+ Engineers</div>

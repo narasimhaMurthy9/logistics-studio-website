@@ -19,8 +19,8 @@ export function ContactCta() {
             <Link to="/contact" className="btn-brand" style={{ backgroundColor: 'var(--color-secondary)' }}>
               Talk to Us <ArrowUpRight size={18} />
             </Link>
-            <a href="mailto:hello@logisticsstudio.com" className="underlined-link" style={{ color: '#fff' }}>
-              hello@logisticsstudio.com
+            <a href="mailto:info@logisticsstudio.com" className="underlined-link" style={{ color: '#fff' }}>
+              info@logisticsstudio.com
             </a>
           </div>
         </div>

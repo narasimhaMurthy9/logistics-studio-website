@@ -47,8 +47,8 @@ export function Footer() {
           <div className="footer-contact-block">
             <div>
               <span className="footer-contact-label">Write</span>
-              <a href="mailto:hello@logisticsstudio.com" className="footer-contact-value">
-                test@logisticsstudio.com
+              <a href="mailto:info@logisticsstudio.com" className="footer-contact-value">
+                info@logisticsstudio.com
               </a>
             </div>
             <div>
