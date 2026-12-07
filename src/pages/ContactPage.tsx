@@ -150,7 +150,6 @@ export function ContactPage() {
                 <a href="mailto:info@logisticsstudio.com" style={{ fontWeight: 600 }}>info@logisticsstudio.com</a>
               </div>
             </div>
-            
             <div>
               <div className="body-small text-muted">Focus</div>
               <div style={{ fontWeight: 500 }}>14 Years in Logistics • 400+ Engineers</div>
